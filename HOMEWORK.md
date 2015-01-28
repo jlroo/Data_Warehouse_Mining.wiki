@@ -1,8 +1,9 @@
-# HOMEWORK 1 & 2
+# HOMEWORK 1
 
-| Chapter 1:  	1, 2, 3, 4, 5, 6 |
+CHAPTERS|
 ----|----	
-| Chapter 2:	2, 3, 4, 6	|
+| Chapter 1:  	1, 2, 3, 4, 5, 6 |
+| Chapter 2:	2, 3, 4, 6 |
 
 
 ## Chapter 1
@@ -55,15 +56,15 @@ of several disciplines that strongly influence the development of data mining me
 
 > How is a data warehouse different from a database? How are they similar?
 
-|Differences|
+Differences|
 ----|----
-Data warehouse | Database
-DataW| DataB
+Data warehouse | Database|
+DataW| DataB |
 
-|Similarities|
+Similarities |
 ----|----
-Data warehouse | Database
-DataW| DataB
+Data warehouse | Database|
+DataW| DataB |
 
 
 
@@ -115,23 +116,23 @@ DataW| DataB
 > Explain the difference and similarity between discrimination and classification, between
 	characterization and clustering, and between classification and regression.
 
-|Differences |
+Differences|
 ----|----
-Discrimination | Classification
-DIS|CLASS
-Characterization | Clustering
-CHAR|CLUS
-Classification | Regression
-CLASS|REG
+Discrimination | Classification|
+DIS|CLASS |
+Characterization | Clustering |
+CHAR|CLUS |
+Classification | Regression |
+CLASS|REG |
 
-|Similarities|
+Similarities |
 ----|----
-Discrimination | Classification
-DIS|CLASS
-Characterization | Clustering
-CHAR|CLUS
-Classification | Regression
-CLASS|REG
+Discrimination | Classification|
+DIS|CLASS |
+Characterization | Clustering |
+CHAR|CLUS |
+Classification | Regression |
+CLASS|REG |
 
 #### Exercise 1.6
 
