@@ -57,15 +57,13 @@ of several disciplines that strongly influence the development of data mining me
 
 |Differences|
 ----|----
-|Data warehouse |Database|
-|||
-
-
+Data warehouse | Database
+DataW| DataB
 
 |Similarities|
 ----|----
-|Data warehouse |Database|
-|||
+Data warehouse | Database
+DataW| DataB
 
 
 
@@ -107,9 +105,9 @@ of several disciplines that strongly influence the development of data mining me
 	could be mined)? Can such patterns be generated alternatively by data query processing
 	or simple statistical analysis?
 	
-	 **Data mining: ** often gives businesses enormous amounts of information about their customers' behaviors and buying habits, enabling them to more effectively market their goods.
+	 **Data mining:** often gives businesses enormous amounts of information about their customers' behaviors and buying habits, enabling them to more effectively market their goods.
 	
-	**Traditional market researchers: ** identify an opportunity, collect the needed information, then formulate an appropriate sales strategy. Data mining relies on information that is already available.
+	**Traditional market researchers:** identify an opportunity, collect the needed information, then formulate an appropriate sales strategy. Data mining relies on information that is already available.
 	
 
 #### Exercise 1.5
@@ -117,26 +115,23 @@ of several disciplines that strongly influence the development of data mining me
 > Explain the difference and similarity between discrimination and classification, between
 	characterization and clustering, and between classification and regression.
 
-Differences|
+|Differences |
 ----|----
 Discrimination | Classification
-|
+DIS|CLASS
 Characterization | Clustering
-|
+CHAR|CLUS
 Classification | Regression
-|
+CLASS|REG
 
-
-similarities|
+|Similarities|
 ----|----
 Discrimination | Classification
-|
+DIS|CLASS
 Characterization | Clustering
-|
+CHAR|CLUS
 Classification | Regression
-|
-
-
+CLASS|REG
 
 #### Exercise 1.6
 
@@ -173,27 +168,22 @@ tuples are (in increasing order)
 2.3 Suppose that the values for a given set of data are grouped into intervals. The intervals
 and corresponding frequencies are as follows:
 
-	|Time (in minutes) |	Freq.	|	Rel.  Freq.	|
-	----|----|----
-	0 but less than 5  |	74	  	|				|
-	5 but less than 10 |	44		|				|
-	10 but less than 15| 	30		|				|
-	15 but less than 20|	20		|				|
-	20 but less than 25|	14		|				|
-	25 but less than 30|	14		|				|
-	30 or more		   |	4	   	|				|
+Time (in minutes) |	Freq. |	Rel.  Freq. |
+----|----|----
+0 but less than 5   |	74	  	|			|
+5 but less than 10  |	44		|			|
+10 but less than 15 | 	30		|			|
+15 but less than 20 |	20		|			|
+20 but less than 25 |	14		|			|
+25 but less than 30 |	14		|			|
+30 or more		   |	4	   	|		|
 	
-	
-			
 a.	What is the width of each class?		
 b.	How many sessions in the sample?		
-c.	What is the relative frequency of sessions		
-	15 but less than 20?		
-d.	What is the cumulative frequency of sessions		
-	15 but less than 20?		
+c.	What is the relative frequency of sessions 15 but less than 20?		
+d.	What is the cumulative frequency of sessions 15 but less than 20?		
 e.	In what class does the median occur?		
 f.	Compute an approximate median.		
-
 
 #### Exercise 2.4
 
