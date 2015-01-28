@@ -117,24 +117,24 @@ of several disciplines that strongly influence the development of data mining me
 > Explain the difference and similarity between discrimination and classification, between
 	characterization and clustering, and between classification and regression.
 
-|Differences|
+Differences|
 ----|----
-| Discrimination | Classification |
-| | |
-|Characterization|Clustering|
-| | |
-|Classification | Regression|
-|| |
+Discrimination | Classification
+|
+Characterization | Clustering
+|
+Classification | Regression
+|
 
 
-|similarities|
+similarities|
 ----|----
-| Discrimination | Classification |
-| | |
-|Characterization|Clustering|
-| | |
-|Classification | Regression|
-|| |
+Discrimination | Classification
+|
+Characterization | Clustering
+|
+Classification | Regression
+|
 
 
 
