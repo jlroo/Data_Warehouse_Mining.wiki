@@ -56,6 +56,14 @@ of several disciplines that strongly influence the development of data mining me
 
 > How is a data warehouse different from a database? How are they similar?
 
+| First Header  | Second Header | Third Header         |
+| :------------ | :-----------: | -------------------: |
+| First row     | Data          | Very long data entry |
+| Second row    | **Cell**      | *Cell*               |
+| Third row     | Cell that spans across two columns  ||
+[Table caption, works as a reference][section-mmd-tables-table1] 
+
+
 Differences|
 ----|----
 Data warehouse | Database|
