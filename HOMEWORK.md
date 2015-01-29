@@ -35,7 +35,6 @@ This is a field that incorporated different techniques during the process to obt
 6. Pattern evaluation (to identify the truly interesting patterns representing knowledge based on interestingness measures—see Section 1.4.6)|
 7. Knowledge presentation (where visualization and knowledge representation techniques are used to present mined knowledge to users)|
 
-
 ### Exercise 1.2
 
 **How is a data warehouse different from a database? How are they similar?**
@@ -80,6 +79,28 @@ Both are a repository (central location) in which data is stored constantly and 
 **Outlier analysis**
 *
  
+
+• Association is the discovery of association rules showing attribute-value conditions that occur fre-
+quently together in a given set of data. For example, a data mining system may find association rules
+like
+major(X, “computing science””) ⇒ owns(X, “personal computer”) [support = 12%, confidence = 98%]
+where X is a variable representing a student. The rule indicates that of the students under study,
+12% (support) major in computing science and own a personal computer. There is a 98% probability
+(confidence, or certainty) that a student in this group owns a personal computer.
+• Classification differs from prediction in that the former is to construct a set of models (or functions)
+that describe and distinguish data class or concepts, whereas the latter is to predict some missing or
+unavailable, and often numerical, data values. Their similarity is that they are both tools for prediction:
+Classification is used for predicting the class label of data objects and prediction is typically used for
+predicting missing numerical data values.
+• Clustering analyzes data objects without consulting a known class label. The objects are clustered
+or grouped based on the principle of maximizing the intraclass similarity and minimizing the interclass
+similarity. Each cluster that is formed can be viewed as a class of objects. Clustering can also facilitate
+taxonomy formation, that is, the organization of observations into a hierarchy of classes that group
+similar events together.
+• Data evolution analysis describes and models regularities or trends for objects whose behavior
+changes over time. Although this may include characterization, discrimination, association, classifi-
+cation, or clustering of time-related data, distinct features of such an analysis include time-series data
+analysis, sequence or periodicity pattern matching, and similarity-based data analysis.
 
 #### Exercise 1.4
 
@@ -132,18 +153,24 @@ IoT (Internet of things) is the interconnection of uniquely identifiable embedde
 19, 20, 20, 23, 25, 25, 29, 29, 29, 29, 33, 35, 35, 38, 38, 38, 40, 42, 46, 48, 53, 75, 79, 80
 
 **(a) What is the mean of the data?What is the median?**
+
 **(b) What is the mode of the data? Comment on the data’s modality (i.e., bimodal,trimodal, etc.).**
+
 **(c) What is the midrange of the data?**
+
 **(d) Can you find (roughly) the first quartile (Q1) and the third quartile (Q3) of the data?**
+
 **(e) Give the five-number summary of the data.**
+
 **(f) Show a boxplot of the data.**
+
 **(g) How is a quantile–quantile plot different from a quantile plot?*8
 
 **R CODE**
 
-	> DATA2.2 <- c(19, 20, 20, 23, 25, 25, 29, 29, 29, 29, 33, 35, 35, 38, 
+    > DATA2.2 <- c(19, 20, 20, 23, 25, 25, 29, 29, 29, 29, 33, 35, 35, 38, 
           38, 38, 40, 42, 46, 48, 53, 75, 79, 80)
-  	> stat.desc(DATA2.2)
+    > stat.desc(DATA2.2)
 
 **Decriptive Statistics**
 
@@ -177,18 +204,22 @@ Time (in minutes) | Freq. |	Rel.  Freq. |	Cum Freq.|
 30 or more |	4 | 	0.02 |	1 |
 TOTAL = 200 | | | |
  	
-**a.** What is the width of each class?		
-**b.** How many sessions in the sample?		
-**c.** What is the relative frequency of sessions 15 but less than 20?		
-**d.** What is the cumulative frequency of sessions 15 but less than 20?		
-**e.** In what class does the median occur?		
-**f.** Compute an approximate median.		
+**a. What is the width of each class?**	
+
+**b. How many sessions in the sample?**
+
+**c. What is the relative frequency of sessions 15 but less than 20?**
+	
+**d. What is the cumulative frequency of sessions 15 but less than 20?**
+		
+**e. In what class does the median occur?**
+
+**f. Compute an approximate median.**
 
 **R CODE**
 
     > DATA2.3<-c(74,44,30,20,14,14,4)
     > summary(DATA2.3)
-
 
 Min. | 1st Qu. | Median  |  Mean | 3rd Qu. |  Max. |
 ----|----|----|----|----|----|
@@ -220,10 +251,13 @@ ANSWERS|
 50 |	31.2|61 |35.7|
 
 **(a) Calculate the mean, median, and standard deviation of age and %fat.**
+
 **(b) Draw the boxplots for age and %fat.**
+
 **(c) Draw a scatter plot and a q-q plot based on these two variables.**
 
 **R CODE**
+
 	> AGE <-c(23,23,27,27,39,41,47,49,50,52,
 		+ 54,54,56,57,58,58,60,61)
 		
