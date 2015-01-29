@@ -40,9 +40,6 @@ This is a field that incorporated different techniques during the process to obt
 
 **How is a data warehouse different from a database? How are they similar?**
 
-Similarities between a data warehouse and a database: Both are repositories of information, storing huge
-amounts of persistent data.
-
 Differences between Data warehouse and Database |
 ---|--- 
 Information from different periods of time that as a common schema for easy analysis and decision making. Represents the current status of the data being stored.This data is interrelated and their schema might be different depending of the type of information being stored. |
@@ -57,11 +54,13 @@ Both are a repository (central location) in which data is stored constantly and 
 
 **Give examples of each data mining functionality, using a real-life database that you are familiar with.**
 
-**Characterization
-*
+**ANSWER**
 
-**Discrimination**
-*
+**Characterization:** Can be done by summarizing general characteristics of a population or sample. 
+* Characteristics of Users that like to play games of mobile phones and Users that dont play games on mobile phones.
+
+**Discrimination:** Compares general characteristics of the target population or sample with a contrary population or sample to the target one.
+* Users that like to use their mobile phones in Loud and users that like to use their phone is silent.
 
 **Association Analysis**
 *
@@ -120,7 +119,6 @@ CLASS|REG |
 **Based on your observations, describe another possible kind of knowledge that needs to be discovered by data mining methods but has not been listed in this chapter.**
 
 **Does it require a mining methodology that is quite different from those outlined in this chapter?**
-	
 
 Personally I believe that IoT (Internet of things) requires a new type of data mining approach as IoT have multiple inputs and outputs from many devices that are integrated around a particular application, subject or user. Creating a all new world where data with different schemas, categories, values and measures have to be interconnected in order to gain insides of these interactions between multiple things.
 
