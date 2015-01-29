@@ -1,9 +1,24 @@
 # HOMEWORK 1
 
+
 CHAPTERS|
 ----|----	
-| Chapter 1:  	1, 2, 3, 4, 5, 6 |
-| Chapter 2:	2, 3, 4, 6 |
+| [Chapter 1](#chapter-1):  	1, 2, 3, 4, 5, 6 |
+| [Chapter 2](#chapter-2):	2, 3, 4, 6 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 ## Chapter 1
