@@ -32,7 +32,7 @@ This is a field that incorporated different techniques during the process to obt
 3. Data selection (where data relevant to the analysis task are retrieved from the database)|
 4. Data transformation (where data are transformed and consolidated into forms appropriate for mining by performing summary or aggregation operations)|
 5. Data mining (an essential process where intelligent methods are applied to extract data patterns)|
-6. Pattern evaluation (to identify the truly interesting patterns representing knowledge based on interestingness measures—see Section 1.4.6)|
+6. Pattern evaluation (to identify the truly interesting patterns representing knowledge based on interestingness measures)|
 7. Knowledge presentation (where visualization and knowledge representation techniques are used to present mined knowledge to users)|
 
 ### Exercise 1.2
@@ -82,11 +82,9 @@ Both are a repository (central location) in which data is stored constantly and 
 
 **Can such patterns be generated alternatively by data query processing or simple statistical analysis?**
 	
-**Data mining:** often gives businesses enormous amounts of information about their customers' behaviors and buying habits, enabling them to more effectively market their goods.
+There are plenty examples of data mining use in real business applications. With the boom of social media consumers are more open about what they like and how they interact with many products creating an incredible opportunity for business to take advantage of this valuable information.(customers' behaviors, buying habits, preference, among others). Moreover this information is constantly changing business are gaining information from consumers every seconds and its important to leverage and manipulate this information in a efficient and responsible matter. 
+In contrast non data mining method are useful when the information that we need is accessible and  easy to process after that companies can perform regular data queries and statistical analysis to  generate a particular strategy for the business.
 	
-**Traditional market researchers:** identify an opportunity, collect the needed information, then formulate an appropriate sales strategy. Data mining relies on information that is already available.
-	
-
 #### Exercise 1.5
 
 **Explain the difference and similarity between discrimination and classification, between characterization and clustering, and between classification and regression.**
