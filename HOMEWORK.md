@@ -292,4 +292,7 @@ Suppose that a hospital tested the age and body fat data for 18 randomly selecte
 
 **RESULTS**
 
-![Distance Tables](https://lh6.googleusercontent.com/AVtE_vZydsswG2XZ2frlCuEr4f0X6V1Laznpf7pLtUze7chWV7TxCJ6kemKQ1wcwzlJV5SU2CrY=w1255-h574)
+![TABLE1](https://lh3.googleusercontent.com/QsPyoa8CPzE_8e3EezUvTGX3Whm-SBkUp7F7mR_D1_csMZ2PYxEmsk__KK2warbQ1pUvkBTKC0o=w1255-h574)|![TABLE2](https://lh5.googleusercontent.com/BGSUOUkcNHOzKHZuZuZ0DtRz8qAaXV0omTsFOrLtkORkzzaYVrFzyL0YypqtVbpIya8pyOuxWAk=w1255-h574)|
+----|----
+![TABLE3](https://lh4.googleusercontent.com/I484EUyVrwdl-Sw9lRJaKyJRveWnNXHtX2Rowbz1bzx9DPQG7oY6Ltw6wSSY4PoiuC8zRl-AEP0=w1255-h574)|
+![TABLE4](https://lh3.googleusercontent.com/jrMRk9JeESfvFtoGB2ffWv3_BCyuUIxvXtXLss3gy-ymzdjB3uNOYIZLOUZeEnCTJ52gaFHW9rw=w1255-h574)|
