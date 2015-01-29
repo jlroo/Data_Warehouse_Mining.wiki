@@ -76,7 +76,7 @@ Both are a repository (central location) in which data is stored constantly and 
 **Outlier analysis:** Is an observation that deviates drastically from the other observations in the population/sample.
 * An outlier may indicate bad data, either a mistake made during the data entry of software problems also outliers may be due to random variation in the sample and in some cases they are very important in order to prove or disprove theories.  
 
-#### Exercise 1.4
+### Exercise 1.4
 
 **Present an example where data mining is crucial to the success of a business. What data mining functionalities does this business need (e.g., think of the kinds of patterns that could be mined)?**
 
@@ -85,7 +85,7 @@ Both are a repository (central location) in which data is stored constantly and 
 There are plenty examples of data mining use in real business applications. With the boom of social media consumers are more open about what they like and how they interact with many products creating an incredible opportunity for business to take advantage of this valuable information.(customers' behaviors, buying habits, preference, among others). Moreover this information is constantly changing business are gaining information from consumers every seconds and its important to leverage and manipulate this information in a efficient and responsible matter. 
 In contrast non data mining method are useful when the information that we need is accessible and  easy to process after that companies can perform regular data queries and statistical analysis to  generate a particular strategy for the business.
 	
-#### Exercise 1.5
+### Exercise 1.5
 
 **Explain the difference and similarity between discrimination and classification, between characterization and clustering, and between classification and regression.**
 
@@ -113,7 +113,26 @@ Similarities between Classification and Regression |
 ----|----
 CLASS|REG |
 
-#### Exercise 1.6
+
+Discrimination differs from classification in that the former refers to a comparison of the general
+features of target class data objects with the general features of objects from one or a set of contrast-
+ing classes, while the latter is the process of finding a set of models (or functions) that describe and
+distinguish data classes or concepts for the purpose of being able to use the model to predict the class
+of objects whose class label is unknown. Discrimination and classification are similar in that they both
+deal with the analysis of class data objects.
+
+• Characterization differs from clustering in that the former refers to a summarization of the general
+characteristics or features of a target class of data while the latter deals with the analysis of data objects
+without consulting a known class label. This pair of tasks is similar in that they both deal with grouping
+together objects or data that are related or have high similarity in comparison to one another.
+
+• Classification differs from prediction in that the former is the process of finding a set of models
+(or functions) that describe and distinguish data class or concepts while the latter predicts missing or
+unavailable, and often numerical, data values. This pair of tasks is similar in that they both are tools for
+prediction: Classification is used for predicting the class label of data objects and prediction is typically
+used for predicting missing numerical data values.
+
+### Exercise 1.6
 
 **Based on your observations, describe another possible kind of knowledge that needs to be discovered by data mining methods but has not been listed in this chapter.**
 
@@ -124,7 +143,7 @@ Personally I believe that IoT (Internet of things) requires a new type of data m
 IoT (Internet of things) is the interconnection of uniquely identifiable embedded computing devices within the existing Internet infrastructure. (Sources: http://www.cisco.com/web/solutions/trends/iot/overview.html)
 
 ## Chapter 2
-#### Exercise 2.2
+### Exercise 2.2
 
 **Suppose that the data for analysis includes the attribute age. The age values for the data tuples are (in increasing order)**
 
@@ -168,7 +187,7 @@ In this data we have value 29 as the entry that repeats with greatest frequency.
 
 A QQ Plot is a different type of plot from a box plot in the sense that QQ plots measure the distribution of one univariate against the corresponding quantiles of another univariate distribution.
 
-#### Exercise 2.3
+### Exercise 2.3
 
 **Suppose that the values for a given set of data are grouped into intervals. The intervals and corresponding frequencies are as follows:**
 
@@ -213,7 +232,7 @@ ANSWERS|
 **e.** Width = 35|
 **f.** Median =	28.57|
 
-#### Exercise 2.4
+### Exercise 2.4
 
 **Suppose that a hospital tested the age and body fat data for 18 randomly selected adults with the following results:**
 
@@ -269,7 +288,7 @@ ANSWERS|
 
 ![QQ_PLOT](https://lh6.googleusercontent.com/EVG_NINJ4ydhLh0wcA2hfYhCfQJFD5xiwPla_HXi1tHrDqOX93sfeAOlH5xfon5vd0n9ttS6_CM=w1255-h574)
 
-#### Exercise 2.6
+### Exercise 2.6
 
 **Given two objects represented by the tuples (5, 1,22, 7) and (10, 0, 20, 4):**
 **(a) Compute the Euclidean distance between the two objects.**
