@@ -151,8 +151,7 @@ IoT (Internet of things) is the interconnection of uniquely identifiable embedde
 
 #### Exercise 2.2
 
-Suppose that the data for analysis includes the attribute age. The age values for the data
-tuples are (in increasing order) 
+Suppose that the data for analysis includes the attribute age. The age values for the data tuples are (in increasing order) 
 
 19, 20, 20, 23, 25, 25, 29, 29, 29, 29, 33, 35, 35, 38, 38, 38, 40, 42, 46, 48, 53, 75, 79, 80
 
@@ -164,21 +163,35 @@ tuples are (in increasing order)
 (f) Show a boxplot of the data.
 (g) How is a quantile–quantile plot different from a quantile plot?
 
+**R CODE**
+
+	> DATA2.2 <- c(19, 20, 20, 23, 25, 25, 29, 29, 29, 29, 33, 35, 35, 38, 38, 38, 40, 42, 46, 48, 53, 75, 79, 80)
+	> stat.desc(DATA2.2)
+
+**Decriptive Statistics**
+
+nbr.val | nbr.null | nbr.na | min | max | range | sum |
+----|----|----|----|----|----|----|
+24.0000000 | 0.0000000 | 0.0000000 | 19.0000000 | 80.0000000 | 61.0000000 | 928.0000000 |
+median | mean | SE.mean CI.mean.0.95 | var | std.dev | coef.var |
+----|----|----|----|----|----|----|
+35.0000000 | 38.6666667 | 3.5993491 | 7.4458209 | 310.9275362 | 17.6331374 | 0.4560294 |
+
+
 #### Exercise 2.3
 
-2.3 Suppose that the values for a given set of data are grouped into intervals. The intervals
-and corresponding frequencies are as follows:
+2.3 Suppose that the values for a given set of data are grouped into intervals. The intervals and corresponding frequencies are as follows:
 
-Time (in minutes) |	Freq. |	Rel.  Freq. |
-----|----|----
-0 but less than 5   |	74	  	|			|
-5 but less than 10  |	44		|			|
-10 but less than 15 | 	30		|			|
-15 but less than 20 |	20		|			|
-20 but less than 25 |	14		|			|
-25 but less than 30 |	14		|			|
-30 or more		   |	4	   	|		|
-	
+Time (in minutes) | Freq. |	Rel.  Freq. |	Cum Freq.|
+0 but less than 5 |	74 |	0.37 |	0.37|
+5 but less than 10 |	44 |	0.22 |	0.59 |
+10 but less than 15 |	30 |	0.15 |	0.74 |
+15 but less than 20 |	20 |	0.1 |	0.84 |
+20 but less than 25	| 14 |	0.07 |	0.91 |
+25 but less than 30 |	14 | 0.07 |	0.98 |
+30 or more |	4 | 	0.02 |	1 |
+TOTAL	200		| | | |
+ 	
 a.	What is the width of each class?		
 b.	How many sessions in the sample?		
 c.	What is the relative frequency of sessions 15 but less than 20?		
@@ -186,22 +199,95 @@ d.	What is the cumulative frequency of sessions 15 but less than 20?
 e.	In what class does the median occur?		
 f.	Compute an approximate median.		
 
+**R CODE**
+
+	> DATA2.3<-c(74,44,30,20,14,14,4)
+	> summary(DATA2.3)
+	   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+	   4.00   14.00   20.00   28.57   37.00   74.00
+	   
+ANSWERS|
+---|---
+a.	L_1	5|
+b.	n	200|
+c.	Σfreq_l	|
+d.	freq_median	20|
+e.	width	35|
+f.	median:	28.57|
+
 #### Exercise 2.4
 
-Suppose that a hospital tested the age and body fat data for 18 randomly selected adults
-with the following results:
-age 23 23 27 27 39 41 47 49 50
-%fat 9.5 26.5 7.8 17.8 31.4 25.9 27.4 27.2 31.2
-age 52 54 54 56 57 58 58 60 61
-%fat 34.6 42.5 28.8 33.4 30.2 34.1 32.9 41.2 35.7
-(a) Calculate the mean, median, and standard deviation of age and %fat.
-(b) Draw the boxplots for age and %fat.
-(c) Draw a scatter plot and a q-q plot based on these two variables.
+Suppose that a hospital tested the age and body fat data for 18 randomly selected adults with the following results:
+
+|AGE | % FAT |
+---|---
+23 |	9.5|
+23 |	26.5|
+27 |	7.8|
+27 |	17.8|
+39 |	31.4|
+41 |	25.9|
+47 |	27.4|
+49 |	27.2|
+50 |	31.2|
+52 |	34.6|
+54 |	42.5|
+54 |	28.8|
+56 |	33.4|
+57 |	30.2|
+58 |	34.1|
+58 |	32.9|
+60 |	41.2|
+61 |	35.7|
+
+> (a) Calculate the mean, median, and standard deviation of age and %fat.
+> (b) Draw the boxplots for age and %fat.
+> (c) Draw a scatter plot and a q-q plot based on these two variables.
+
+**R CODE**
+	
+	> AGE <-c(23,23,27,27,39,41,47,49,50,52,54,54,56,57,58,58,60,61)
+	> FAT_PER<-c(9.5,26.5,7.8,17.8,31.4,25.9,27.4,27.2,31.2,34.6,42.5,28.8,33.4,30.2,34.1,32.9,41.2,35.7)
+	> plot(AGE, FAT_PER, main="SCATTER PLOT AGE VS FAT%", xlab="AGE", ylab="FAT PERCENTAGE")
+	> abline(lm(FAT_PER~AGE), col="red") # regression line (FAT_PER~AGE)
+	> lines(lowess(FAT_PER~AGE), col="blue") # lowess line (AGE,FAT_PER)
+	> plot(SORT_AGE, SORT_FAT, main="QQ PLOT AGE VS FAT%", xlab="AGE", ylab="FAT PERCENTAGE")
+	> abline(lm(SORT_FAT~SORT_AGE), col="red") # regression line (SORT_FAT_PER~SORT_AGE)
+	> lines(lowess(SORT_FAT~SORT_AGE), col="blue") # lowess line (SORT_AGE,SORT_FAT_PER)
+	> dist(rbind(x, y), method = "euclidean")
+
+**RESULTS**
+
+![SCATTER_PLOT](https://lh5.googleusercontent.com/O_Ap7sGRNBWarWZ3OkN5Qa0XTrEaCd0bVZBd4sQOhHYJmZrshxPJBLEDmqDc6Yg1TCYtXoCSIEQ=w1255-h574)
+![QQ_PLOT](https://lh3.googleusercontent.com/AL3tgP9NWSQ5Y34Ivbhl7JiEyPK1rcH9XutHxOHoPDRUW6D27wgFbM62SYu8P3wNGtyWDMwtTR0=w1255-h574)
 
 #### Exercise 2.6
 
-Given two objects represented by the tuples (22, 1, 42, 10) and (20, 0, 36, 8):
-(a) Compute the Euclidean distance between the two objects.
-(b) Compute the Manhattan distance between the two objects.
-(c) Compute the Minkowski distance between the two objects, using q D 3.
-(d) Compute the supremum distance between the two objects.
+**R CODE**
+
+	>  i <- c(5, 1,22, 7)
+	>  j <- c(10, 0, 20, 4)
+	
+	>  dist(rbind(i, j), method = "euclidean")
+	
+	         i
+	j 6.244998
+	
+	>  dist(rbind(i, j), method = "manhattan")
+	
+	   i
+	j 11
+	
+	>  dist(rbind(i, j), method = "minkowski")
+	
+	         i
+	j 6.244998
+	
+	>  dist(rbind(i, j), method = "maximum")
+	
+	  i
+	j 5
+
+**RESULTS**
+
+![Distance Tables](https://lh6.googleusercontent.com/9zLQPESiMAtfc4wwCWMirsNsh2rreFrpNpVrm7KBgWKuJ5cZ81jYrUOz_uygtES87oTvviefQCU=w1255-h574)
