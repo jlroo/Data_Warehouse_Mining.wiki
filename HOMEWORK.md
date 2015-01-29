@@ -275,9 +275,13 @@ ANSWERS|
 ### Exercise 2.6
 
 **Given two objects represented by the tuples (5, 1,22, 7) and (10, 0, 20, 4):**
+
 **(a) Compute the Euclidean distance between the two objects.**
+
 **(b) Compute the Manhattan distance between the two objects.**
+
 **(c) Compute the Minkowski distance between the two objects, using q D 3.**
+
 **(d) Compute the supremum distance between the two objects.**
 
 **R CODE**
