@@ -161,7 +161,7 @@ IoT (Internet of things) is the interconnection of uniquely identifiable embedde
 
 **(f) Show a boxplot of the data.**
 
-**(g) How is a quantile–quantile plot different from a quantile plot?*8
+**(g) How is a quantile–quantile plot different from a quantile plot?**
 
 **R CODE**
 
