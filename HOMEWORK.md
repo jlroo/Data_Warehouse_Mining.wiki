@@ -39,15 +39,15 @@ This is a field that incorporated different techniques during the process to obt
 Similarities between a data warehouse and a database: Both are repositories of information, storing huge
 amounts of persistent data.
 
-**Differences**| |
----|
-Data warehouse | Database|
-Information from different periods of time that as a common schema for easy analysis and decision making | Represents the current status of the data being stored. This data is interrelated and their schema might be different depending of the type of information being stored.|
 
-**Similarities**| |
----|
-Data warehouse | Database|
-DataW | DataB |
+Differences between Data warehouse and Database|
+---|---
+Information from different periods of time that as a common schema for easy analysis and decision making.
+Represents the current status of the data being stored. This data is interrelated and their schema might be different depending of the type of information being stored.|
+
+Similarities between Data warehouse and Database|
+---|---
+Both are a repository (central location) in which data is stored constantly and managed in large amounts. |
 
 ### Exercise 1.3
 
