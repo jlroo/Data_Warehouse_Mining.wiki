@@ -261,6 +261,7 @@ Suppose that a hospital tested the age and body fat data for 18 randomly selecte
 
 ![SCATTER_PLOT](https://lh5.googleusercontent.com/nsFjy_LkVOUMvF7VAnqsJiMxcL51KJaDFV4U70JwRsVUtFKeOnbLixXRB5-6HfQnaiOGFv9bAT4=w1255-h574)
 
+![QQ_PLOT](https://lh6.googleusercontent.com/EVG_NINJ4ydhLh0wcA2hfYhCfQJFD5xiwPla_HXi1tHrDqOX93sfeAOlH5xfon5vd0n9ttS6_CM=w1255-h574)
 #### Exercise 2.6
 
 **R CODE**
