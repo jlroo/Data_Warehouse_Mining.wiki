@@ -3,7 +3,7 @@
 CHAPTERS|
 ----|----	
 | [Chapter 1](#chapter-1):  	1, 2, 3, 4, 5, 6 |
-| [Chapter 2](#chapter-2):	2, 3, 4, 6 |
+| [Chapter 2](#chapter-2):	[2](#exercise-22), [3](#exercise-22), [4](#exercise-22), [6](#exercise-26) |
 
 ## Chapter 1
 ### Exercise 1.1
