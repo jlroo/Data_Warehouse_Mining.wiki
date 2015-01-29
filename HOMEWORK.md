@@ -140,9 +140,7 @@ CLASS|REG |
 	be discovered by data mining methods but has not been listed in this chapter. Does it
 	require a mining methodology that is quite different from those outlined in this chapter?
 	
-Personally I believe that IoT (Internet of things) requires a new type of data mining approach as IoT have multiple inputs and outputs from many devices 
-that are integrated around a particular application, subject or user. Creating a all new world where data of with different schemas, categories, values and measures 
-have to merge in order to gain insides of these interactions between multiple things.
+Personally I believe that IoT (Internet of things) requires a new type of data mining approach as IoT have multiple inputs and outputs from many devices that are integrated around a particular application, subject or user. Creating a all new world where data with different schemas, categories, values and measures have to be interconnected in order to gain insides of these interactions between multiple things.
 
 IoT (Internet of things) is the interconnection of uniquely identifiable embedded computing devices within the existing Internet infrastructure. (Sources: http://www.cisco.com/web/solutions/trends/iot/overview.html)
 
@@ -151,8 +149,7 @@ IoT (Internet of things) is the interconnection of uniquely identifiable embedde
 
 Suppose that the data for analysis includes the attribute age. The age values for the data tuples are (in increasing order) 
 
-19, 20, 20, 23, 25, 25, 29, 29, 29, 29, 33, 35,
-35, 38, 38, 38, 40, 42, 46, 48, 53, 75, 79, 80
+19, 20, 20, 23, 25, 25, 29, 29, 29, 29, 33, 35, 35, 38, 38, 38, 40, 42, 46, 48, 53, 75, 79, 80
 
 **(a)** What is the mean of the data?What is the median?
 **(b)** What is the mode of the data? Comment on the data’s modality (i.e., bimodal,trimodal, etc.).
@@ -178,6 +175,13 @@ median | mean | SE.mean CI.mean.0.95 | var | std.dev | coef.var |
 ----|----|----|----|----|----|----|
 35.00 | 38.656 | 3.59 | 7.44 | 310.92 | 17.63 | 0.45 |
 
+![BOXPLOT](https://lh5.googleusercontent.com/bJjbLmQ9NiMbIjb4SyKudSGaL_dwULh7dZeT6GlQMmVfjvW9qMCEko6HwoDy5TmL0LX3vZRv_rM=w1255-h574)
+
+**Modality** = values occurring with the greatest frequency.
+In this data we have value 29 as the entry that repeats with greatest frequency. 
+
+A QQ Plot is a different type of plot from a box plot in the sense that QQ plots measure the distribution of one univariate against the corresponding quantiles of another univariate distribution.
+
 #### Exercise 2.3
 
 2.3 Suppose that the values for a given set of data are grouped into intervals. The intervals and corresponding frequencies are as follows:
@@ -201,10 +205,12 @@ TOTAL = 200 | | | |
 **f.** Compute an approximate median.		
 
 **R CODE**
-		> DATA2.3<-c(74,44,30,20,14,14,4)
-		> summary(DATA2.3)
-		Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
-		4.00   14.00   20.00   28.57   37.00   74.00
+    > DATA2.3<-c(74,44,30,20,14,14,4)
+    > summary(DATA2.3)
+
+Min. | 1st Qu. | Median  |  Mean | 3rd Qu. |  Max. |
+----|----|----|----|----|----|
+4.00 |  14.00 |  20.00 | 28.57 | 37.00 | 74.00 |
 	   
 ANSWERS|
 ---|---
