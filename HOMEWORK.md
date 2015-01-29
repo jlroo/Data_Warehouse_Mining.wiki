@@ -190,7 +190,7 @@ median | mean | SE.mean CI.mean.0.95 | var | std.dev | coef.var |
 ----|----|----|----|----|----|----|
 35.00 | 38.656 | 3.59 | 7.44 | 310.92 | 17.63 | 0.45 |
 
-![BOXPLOT](https://lh5.googleusercontent.com/bJjbLmQ9NiMbIjb4SyKudSGaL_dwULh7dZeT6GlQMmVfjvW9qMCEko6HwoDy5TmL0LX3vZRv_rM=w1255-h574)
+![BOXPLOT](https://lh3.googleusercontent.com/AHVytuHNJ-DDsi_OaSLG0lRrpl9DUhVZMdM1-oKHt43H0DRQVzlLeM8ltX0jBcR5jqHAaVMP54Q=w1255-h574)
 
 **Modality** = values occurring with the greatest frequency.
 In this data we have value 29 as the entry that repeats with greatest frequency. 
@@ -220,8 +220,10 @@ TOTAL = 200 | | | |
 **f.** Compute an approximate median.		
 
 **R CODE**
+
     > DATA2.3<-c(74,44,30,20,14,14,4)
     > summary(DATA2.3)
+
 
 Min. | 1st Qu. | Median  |  Mean | 3rd Qu. |  Max. |
 ----|----|----|----|----|----|
