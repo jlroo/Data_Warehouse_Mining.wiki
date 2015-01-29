@@ -275,20 +275,9 @@ Suppose that a hospital tested the age and body fat data for 18 randomly selecte
         > i <- c(5, 1,22, 7)
         > j <- c(10, 0, 20, 4)
         > dist(rbind(i, j), method = "euclidean")
-                 i
-        j 6.244998
-	
         > dist(rbind(i, j), method = "manhattan")
-	   i
-        j 11
-	
         > dist(rbind(i, j), method = "minkowski")
-	         i
-        j 6.244998
-	
         > dist(rbind(i, j), method = "maximum")
-	  i
-	j 5
 
 **RESULTS**
 
