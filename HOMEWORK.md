@@ -113,24 +113,21 @@ Similarities between Classification and Regression |
 ----|----
 CLASS|REG |
 
+Discrimination differs from classification
 
-Discrimination differs from classification in that the former refers to a comparison of the general
-features of target class data objects with the general features of objects from one or a set of contrast-
-ing classes, while the latter is the process of finding a set of models (or functions) that describe and
+Discrimination refers to a comparison of the general features of target class data objects with the general features of objects from one or a set of contrasting classes.
+
+classification is the process of finding a set of models (or functions) that describe and
 distinguish data classes or concepts for the purpose of being able to use the model to predict the class
-of objects whose class label is unknown. Discrimination and classification are similar in that they both
-deal with the analysis of class data objects.
+of objects whose class label is unknown.
 
-• Characterization differs from clustering in that the former refers to a summarization of the general
-characteristics or features of a target class of data while the latter deals with the analysis of data objects
-without consulting a known class label. This pair of tasks is similar in that they both deal with grouping
-together objects or data that are related or have high similarity in comparison to one another.
+Characterization refers to a summarization of the general characteristics or features of a target class of data while the latter deals with the analysis of data objects without consulting a known class label. 
 
-• Classification differs from prediction in that the former is the process of finding a set of models
-(or functions) that describe and distinguish data class or concepts while the latter predicts missing or
-unavailable, and often numerical, data values. This pair of tasks is similar in that they both are tools for
-prediction: Classification is used for predicting the class label of data objects and prediction is typically
-used for predicting missing numerical data values.
+This pair of tasks is similar in that they both deal with grouping together objects or data that are related or have high similarity in comparison to one another.
+
+Classification is the process of finding a set of models (or functions) that describe and distinguish data class or concepts 
+
+Regression predicts missing or unavailable, and often numerical, data values. This pair of tasks is similar in that they both are tools for prediction: 
 
 ### Exercise 1.6
 
