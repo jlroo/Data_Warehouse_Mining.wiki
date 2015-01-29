@@ -89,22 +89,28 @@ In contrast non data mining method are useful when the information that we need 
 
 **Explain the difference and similarity between discrimination and classification, between characterization and clustering, and between classification and regression.**
 
-Differences| |
-----|----
-Discrimination | Classification|
-DIS|CLASS |
-Characterization | Clustering |
+Difference between Discrimination and Classification|
+---|---
+DIS CLASS |
+
+Difference between Characterization and Clustering |
+---|---
 CHAR|CLUS |
-Classification | Regression |
+
+Difference between Classification and Regression |
+---|---
 CLASS|REG |
 
-Similarities | |
+Similarities between Discrimination and Classification| 
 ----|----
-Discrimination | Classification|
 DIS|CLASS |
-Characterization | Clustering |
+
+Similarities between Characterization and Clustering |
+----|----
 CHAR|CLUS |
-Classification | Regression |
+
+Similarities between Classification and Regression |
+----|----
 CLASS|REG |
 
 #### Exercise 1.6
