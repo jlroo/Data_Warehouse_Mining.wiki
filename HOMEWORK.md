@@ -171,6 +171,7 @@ IoT (Internet of things) is the interconnection of uniquely identifiable embedde
     > DATA2.2 <- c(19, 20, 20, 23, 25, 25, 29, 29, 29, 29, 33, 35, 35, 38, 
           38, 38, 40, 42, 46, 48, 53, 75, 79, 80)
     > stat.desc(DATA2.2)
+    > boxplot(DATA2.2, main="DATA TUPLES", ylab="AGE")
 
 **Decriptive Statistics**
 
