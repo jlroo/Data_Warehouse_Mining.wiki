@@ -144,8 +144,7 @@ Personally I believe that IoT (Internet of things) requires a new type of data m
 that are integrated around a particular application, subject or user. Creating a all new world where data of with different schemas, categories, values and measures 
 have to merge in order to gain insides of these interactions between multiple things.
 
-IoT (Internet of things) is the interconnection of uniquely identifiable embedded computing devices within the existing Internet infrastructure.
-(Sources: http://www.cisco.com/web/solutions/trends/iot/overview.html)
+IoT (Internet of things) is the interconnection of uniquely identifiable embedded computing devices within the existing Internet infrastructure. (Sources: http://www.cisco.com/web/solutions/trends/iot/overview.html)
 
 ## Chapter 2
 
@@ -173,6 +172,7 @@ Suppose that the data for analysis includes the attribute age. The age values fo
 nbr.val | nbr.null | nbr.na | min | max | range | sum |
 ----|----|----|----|----|----|----|
 24.0000000 | 0.0000000 | 0.0000000 | 19.0000000 | 80.0000000 | 61.0000000 | 928.0000000 |
+
 median | mean | SE.mean CI.mean.0.95 | var | std.dev | coef.var |
 ----|----|----|----|----|----|----|
 35.0000000 | 38.6666667 | 3.5993491 | 7.4458209 | 310.9275362 | 17.6331374 | 0.4560294 |
@@ -183,6 +183,7 @@ median | mean | SE.mean CI.mean.0.95 | var | std.dev | coef.var |
 2.3 Suppose that the values for a given set of data are grouped into intervals. The intervals and corresponding frequencies are as follows:
 
 Time (in minutes) | Freq. |	Rel.  Freq. |	Cum Freq.|
+----|----|----|----|
 0 but less than 5 |	74 |	0.37 |	0.37|
 5 but less than 10 |	44 |	0.22 |	0.59 |
 10 but less than 15 |	30 |	0.15 |	0.74 |
@@ -190,10 +191,10 @@ Time (in minutes) | Freq. |	Rel.  Freq. |	Cum Freq.|
 20 but less than 25	| 14 |	0.07 |	0.91 |
 25 but less than 30 |	14 | 0.07 |	0.98 |
 30 or more |	4 | 	0.02 |	1 |
-TOTAL	200		| | | |
+TOTAL	200 | | | |
  	
-a.	What is the width of each class?		
-b.	How many sessions in the sample?		
+a.What is the width of each class?		
+b.How many sessions in the sample?		
 c.	What is the relative frequency of sessions 15 but less than 20?		
 d.	What is the cumulative frequency of sessions 15 but less than 20?		
 e.	In what class does the median occur?		
@@ -208,12 +209,12 @@ f.	Compute an approximate median.
 	   
 ANSWERS|
 ---|---
-a.	L_1	5|
-b.	n	200|
-c.	Σfreq_l	|
-d.	freq_median	20|
-e.	width	35|
-f.	median:	28.57|
+**a.** L_1 = 5|
+**b.** n = 200|
+**c.** Σfreq_l = 0.1
+**d.** Freq_median = 20|
+**e.** Width = 35|
+**f.** Median =	28.57|
 
 #### Exercise 2.4
 
@@ -258,8 +259,7 @@ Suppose that a hospital tested the age and body fat data for 18 randomly selecte
 
 **RESULTS**
 
-![SCATTER_PLOT](https://lh5.googleusercontent.com/O_Ap7sGRNBWarWZ3OkN5Qa0XTrEaCd0bVZBd4sQOhHYJmZrshxPJBLEDmqDc6Yg1TCYtXoCSIEQ=w1255-h574)
-![QQ_PLOT](https://lh3.googleusercontent.com/AL3tgP9NWSQ5Y34Ivbhl7JiEyPK1rcH9XutHxOHoPDRUW6D27wgFbM62SYu8P3wNGtyWDMwtTR0=w1255-h574)
+![SCATTER_PLOT](https://lh5.googleusercontent.com/nsFjy_LkVOUMvF7VAnqsJiMxcL51KJaDFV4U70JwRsVUtFKeOnbLixXRB5-6HfQnaiOGFv9bAT4=w1255-h574)
 
 #### Exercise 2.6
 
@@ -267,27 +267,22 @@ Suppose that a hospital tested the age and body fat data for 18 randomly selecte
 
 	>  i <- c(5, 1,22, 7)
 	>  j <- c(10, 0, 20, 4)
-	
 	>  dist(rbind(i, j), method = "euclidean")
-	
 	         i
 	j 6.244998
 	
 	>  dist(rbind(i, j), method = "manhattan")
-	
 	   i
 	j 11
 	
 	>  dist(rbind(i, j), method = "minkowski")
-	
 	         i
 	j 6.244998
 	
 	>  dist(rbind(i, j), method = "maximum")
-	
 	  i
 	j 5
 
 **RESULTS**
 
-![Distance Tables](https://lh6.googleusercontent.com/9zLQPESiMAtfc4wwCWMirsNsh2rreFrpNpVrm7KBgWKuJ5cZ81jYrUOz_uygtES87oTvviefQCU=w1255-h574)
+![Distance Tables](https://lh6.googleusercontent.com/w4Im_dn11uyzSc1xco2mx98MJ3Xd-PgBx10S-ecMQu4rcQJ_MmaIL9EKFz8v0D7SPq4OKEvPJZU=w1255-h574)
