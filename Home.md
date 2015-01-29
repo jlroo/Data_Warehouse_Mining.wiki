@@ -1,1 +1,3 @@
-Welcome to the Data_Warehouse_Mining wiki!
+#TABLE OF CONTENT
+[HOMEWORK](HOMEWORK#homework-1)
+[ALGORITHMS](ALGO#ALGORITHMS)
