@@ -91,43 +91,27 @@ In contrast non data mining method are useful when the information that we need 
 
 Difference between Discrimination and Classification|
 ---|---
-DIS CLASS |
+Comparing general features for a population or sample VS contrasting classes of the same population/sammple.|
 
 Difference between Characterization and Clustering |
 ---|---
-CHAR|CLUS |
+Models/functions to describe/distinguish data classes to model and predict. Summary of general characteristics or features of the target population/sample.|
 
 Difference between Classification and Regression |
 ---|---
-CLASS|REG |
+Classification is the process of finding a set of models at of the population/sample. Regression predicts data that it isnt available at the time of the analysis this data is often numerical data values.|
 
 Similarities between Discrimination and Classification| 
 ----|----
-DIS|CLASS |
+Both measure nominal data type and analyze object |
 
 Similarities between Characterization and Clustering |
 ----|----
-CHAR|CLUS |
+Grouping of objects or related data to compare against data set values|
 
 Similarities between Classification and Regression |
 ----|----
-CLASS|REG |
-
-Discrimination differs from classification
-
-Discrimination refers to a comparison of the general features of target class data objects with the general features of objects from one or a set of contrasting classes.
-
-classification is the process of finding a set of models (or functions) that describe and
-distinguish data classes or concepts for the purpose of being able to use the model to predict the class
-of objects whose class label is unknown.
-
-Characterization refers to a summarization of the general characteristics or features of a target class of data while the latter deals with the analysis of data objects without consulting a known class label. 
-
-This pair of tasks is similar in that they both deal with grouping together objects or data that are related or have high similarity in comparison to one another.
-
-Classification is the process of finding a set of models (or functions) that describe and distinguish data class or concepts 
-
-Regression predicts missing or unavailable, and often numerical, data values. This pair of tasks is similar in that they both are tools for prediction: 
+Both are use to predict possible trends, one object data type the other numerical values|
 
 ### Exercise 1.6
 
