@@ -150,33 +150,34 @@ IoT (Internet of things) is the interconnection of uniquely identifiable embedde
 
 #### Exercise 2.2
 
-Suppose that the data for analysis includes the attribute age. The age values for the data tuples are (in increasing order) 
+> Suppose that the data for analysis includes the attribute age. The age values for the data tuples are 
+   (in increasing order) 
+    19, 20, 20, 23, 25, 25, 29, 29, 29, 29, 33, 35,
+    35, 38, 38, 38, 40, 42, 46, 48, 53, 75, 79, 80
 
-19, 20, 20, 23, 25, 25, 29, 29, 29, 29, 33, 35, 35, 38, 38, 38, 40, 42, 46, 48, 53, 75, 79, 80
-
-(a) What is the mean of the data?What is the median?
-(b) What is the mode of the data? Comment on the data’s modality (i.e., bimodal,trimodal, etc.).
-(c) What is the midrange of the data?
-(d) Can you find (roughly) the first quartile (Q1) and the third quartile (Q3) of the data?
-(e) Give the five-number summary of the data.
-(f) Show a boxplot of the data.
-(g) How is a quantile–quantile plot different from a quantile plot?
+>  (a) What is the mean of the data?What is the median?
+   (b) What is the mode of the data? Comment on the data’s modality (i.e., bimodal,trimodal, etc.).
+   (c) What is the midrange of the data?
+   (d) Can you find (roughly) the first quartile (Q1) and the third quartile (Q3) of the data?
+   (e) Give the five-number summary of the data.
+   (f) Show a boxplot of the data.
+   (g) How is a quantile–quantile plot different from a quantile plot?
 
 **R CODE**
 
-	> DATA2.2 <- c(19, 20, 20, 23, 25, 25, 29, 29, 29, 29, 33, 35, 35, 38, 38, 38, 40, 42, 46, 48, 53, 75, 79, 80)
-	> stat.desc(DATA2.2)
+	> DATA2.2 <- c(19, 20, 20, 23, 25, 25, 29, 29, 29, 29, 33, 35, 35, 38, 
+          38, 38, 40, 42, 46, 48, 53, 75, 79, 80)
+  	> stat.desc(DATA2.2)
 
 **Decriptive Statistics**
 
 nbr.val | nbr.null | nbr.na | min | max | range | sum |
 ----|----|----|----|----|----|----|
-24.0000000 | 0.0000000 | 0.0000000 | 19.0000000 | 80.0000000 | 61.0000000 | 928.0000000 |
+24.00 | 0.00 | 0.00 | 19.00 | 80.00 | 61.00 | 928.00 |
 
 median | mean | SE.mean CI.mean.0.95 | var | std.dev | coef.var |
 ----|----|----|----|----|----|----|
-35.0000000 | 38.6666667 | 3.5993491 | 7.4458209 | 310.9275362 | 17.6331374 | 0.4560294 |
-
+35.00 | 38.656 | 3.59 | 7.44 | 310.92 | 17.63 | 0.45 |
 
 #### Exercise 2.3
 
@@ -191,17 +192,16 @@ Time (in minutes) | Freq. |	Rel.  Freq. |	Cum Freq.|
 20 but less than 25	| 14 |	0.07 |	0.91 |
 25 but less than 30 |	14 | 0.07 |	0.98 |
 30 or more |	4 | 	0.02 |	1 |
-TOTAL	200 | | | |
+TOTAL = 200 | | | |
  	
-a.What is the width of each class?		
-b.How many sessions in the sample?		
-c.	What is the relative frequency of sessions 15 but less than 20?		
-d.	What is the cumulative frequency of sessions 15 but less than 20?		
-e.	In what class does the median occur?		
-f.	Compute an approximate median.		
+> a.What is the width of each class?		
+  b.How many sessions in the sample?		
+  c.What is the relative frequency of sessions 15 but less than 20?		
+  d.What is the cumulative frequency of sessions 15 but less than 20?		
+  e.In what class does the median occur?		
+  f.Compute an approximate median.		
 
 **R CODE**
-
 	> DATA2.3<-c(74,44,30,20,14,14,4)
 	> summary(DATA2.3)
 	   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
@@ -211,7 +211,7 @@ ANSWERS|
 ---|---
 **a.** L_1 = 5|
 **b.** n = 200|
-**c.** Σfreq_l = 0.1
+**c.** Σfreq_l = 0.1 |
 **d.** Freq_median = 20|
 **e.** Width = 35|
 **f.** Median =	28.57|
@@ -220,33 +220,23 @@ ANSWERS|
 
 Suppose that a hospital tested the age and body fat data for 18 randomly selected adults with the following results:
 
-|AGE | % FAT |
----|---
-23 |	9.5|
-23 |	26.5|
-27 |	7.8|
-27 |	17.8|
-39 |	31.4|
-41 |	25.9|
-47 |	27.4|
-49 |	27.2|
-50 |	31.2|
-52 |	34.6|
-54 |	42.5|
-54 |	28.8|
-56 |	33.4|
-57 |	30.2|
-58 |	34.1|
-58 |	32.9|
-60 |	41.2|
-61 |	35.7|
+|AGE | % FAT | AGE | % FAT |
+---|---|---|---|
+23 |	9.5| 52 |34.6|
+23 |	26.5|54 |42.5|
+27 |	7.8|54 |28.8|
+27 |	17.8|56 |33.4|
+39 |	31.4|57 |30.2|
+41 |	25.9|58 |34.1|
+47 |	27.4|58 |32.9|
+49 |	27.2|60 |41.2|
+50 |	31.2|61 |35.7|
 
 > (a) Calculate the mean, median, and standard deviation of age and %fat.
-> (b) Draw the boxplots for age and %fat.
-> (c) Draw a scatter plot and a q-q plot based on these two variables.
+  (b) Draw the boxplots for age and %fat.
+  (c) Draw a scatter plot and a q-q plot based on these two variables.
 
 **R CODE**
-	
 	> AGE <-c(23,23,27,27,39,41,47,49,50,52,54,54,56,57,58,58,60,61)
 	> FAT_PER<-c(9.5,26.5,7.8,17.8,31.4,25.9,27.4,27.2,31.2,34.6,42.5,28.8,33.4,30.2,34.1,32.9,41.2,35.7)
 	> plot(AGE, FAT_PER, main="SCATTER PLOT AGE VS FAT%", xlab="AGE", ylab="FAT PERCENTAGE")
@@ -269,20 +259,20 @@ Suppose that a hospital tested the age and body fat data for 18 randomly selecte
 	>  i <- c(5, 1,22, 7)
 	>  j <- c(10, 0, 20, 4)
 	>  dist(rbind(i, j), method = "euclidean")
-	         i
-	j 6.244998
+	         **i**
+	**j*8 6.244998
 	
 	>  dist(rbind(i, j), method = "manhattan")
-	   i
-	j 11
+	   **i**
+	**j** 11
 	
 	>  dist(rbind(i, j), method = "minkowski")
-	         i
-	j 6.244998
+	         **i**
+	**j** 6.244998
 	
 	>  dist(rbind(i, j), method = "maximum")
-	  i
-	j 5
+	  **i**
+	**j** 5
 
 **RESULTS**
 
