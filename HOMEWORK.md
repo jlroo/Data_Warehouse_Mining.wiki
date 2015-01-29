@@ -120,7 +120,7 @@ Both are use to predict possible trends, one object data type the other numerica
 
 Personally I believe that IoT (Internet of things) requires a new type of data mining approach as IoT have multiple inputs and outputs from many devices that are integrated around a particular application, subject or user. Creating a all new world where data with different schemas, categories, values and measures have to be interconnected in order to gain insides of these interactions between multiple things.
 
-IoT (Internet of things) is the interconnection of uniquely identifiable embedded computing devices within the existing Internet infrastructure. (Sources: http://www.cisco.com/web/solutions/trends/iot/overview.html)
+> IoT (Internet of things) is the interconnection of uniquely identifiable embedded computing devices within the existing Internet infrastructure. (Sources: http://www.cisco.com/web/solutions/trends/iot/overview.html)
 
 ## Chapter 2
 ### Exercise 2.2
