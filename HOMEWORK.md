@@ -1,9 +1,9 @@
 # HOMEWORK 1
 
-CHAPTERS|
+EXERCISES|
 ----|----	
-| [Chapter 1](#chapter-1):  	1, 2, 3, 4, 5, 6 |
-| [Chapter 2](#chapter-2):	[2](#exercise-22), [3](#exercise-22), [4](#exercise-22), [6](#exercise-26) |
+| **CHAPTER 1**:  	[1](#exercise-11), [2](#exercise-12), [3](#exercise-13), [4](#exercise-14), [5](#exercise-15), [6](#exercise-16) |
+| **CHAPTER 2**:	[2](#exercise-22), [3](#exercise-22), [4](#exercise-22), [6](#exercise-26) |
 
 ## Chapter 1
 ### Exercise 1.1
