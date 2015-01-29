@@ -150,18 +150,18 @@ IoT (Internet of things) is the interconnection of uniquely identifiable embedde
 
 #### Exercise 2.2
 
-> Suppose that the data for analysis includes the attribute age. The age values for the data tuples are 
-   (in increasing order) 
-    19, 20, 20, 23, 25, 25, 29, 29, 29, 29, 33, 35,
-    35, 38, 38, 38, 40, 42, 46, 48, 53, 75, 79, 80
+Suppose that the data for analysis includes the attribute age. The age values for the data tuples are (in increasing order) 
 
->  (a) What is the mean of the data?What is the median?
-   (b) What is the mode of the data? Comment on the data’s modality (i.e., bimodal,trimodal, etc.).
-   (c) What is the midrange of the data?
-   (d) Can you find (roughly) the first quartile (Q1) and the third quartile (Q3) of the data?
-   (e) Give the five-number summary of the data.
-   (f) Show a boxplot of the data.
-   (g) How is a quantile–quantile plot different from a quantile plot?
+19, 20, 20, 23, 25, 25, 29, 29, 29, 29, 33, 35,
+35, 38, 38, 38, 40, 42, 46, 48, 53, 75, 79, 80
+
+(a) What is the mean of the data?What is the median?
+(b) What is the mode of the data? Comment on the data’s modality (i.e., bimodal,trimodal, etc.).
+(c) What is the midrange of the data?
+(d) Can you find (roughly) the first quartile (Q1) and the third quartile (Q3) of the data?
+(e) Give the five-number summary of the data.
+(f) Show a boxplot of the data.
+(g) How is a quantile–quantile plot different from a quantile plot?
 
 **R CODE**
 
@@ -194,12 +194,12 @@ Time (in minutes) | Freq. |	Rel.  Freq. |	Cum Freq.|
 30 or more |	4 | 	0.02 |	1 |
 TOTAL = 200 | | | |
  	
-> a.What is the width of each class?		
-  b.How many sessions in the sample?		
-  c.What is the relative frequency of sessions 15 but less than 20?		
-  d.What is the cumulative frequency of sessions 15 but less than 20?		
-  e.In what class does the median occur?		
-  f.Compute an approximate median.		
+a.What is the width of each class?		
+b.How many sessions in the sample?		
+c.What is the relative frequency of sessions 15 but less than 20?		
+d.What is the cumulative frequency of sessions 15 but less than 20?		
+e.In what class does the median occur?		
+f.Compute an approximate median.		
 
 **R CODE**
 	> DATA2.3<-c(74,44,30,20,14,14,4)
@@ -232,9 +232,9 @@ Suppose that a hospital tested the age and body fat data for 18 randomly selecte
 49 |	27.2|60 |41.2|
 50 |	31.2|61 |35.7|
 
-> (a) Calculate the mean, median, and standard deviation of age and %fat.
-  (b) Draw the boxplots for age and %fat.
-  (c) Draw a scatter plot and a q-q plot based on these two variables.
+(a) Calculate the mean, median, and standard deviation of age and %fat.
+(b) Draw the boxplots for age and %fat.
+(c) Draw a scatter plot and a q-q plot based on these two variables.
 
 **R CODE**
 	> AGE <-c(23,23,27,27,39,41,47,49,50,52,
@@ -243,51 +243,51 @@ Suppose that a hospital tested the age and body fat data for 18 randomly selecte
 	> FAT_PER<-c(9.5,26.5,7.8,17.8,31.4,25.9,27.4,27.2,
 		+ 31.2,34.6,42.5,28.8,33.4,30.2,34.1,32.9,41.2,35.7)
 		
-	> plot(AGE, FAT_PER, main="SCATTER PLOT AGE VS FAT%", xlab="AGE", ylab="FAT PERCENTAGE")
+	> plot(AGE, FAT_PER, main="SCATTER PLOT AGE VS FAT%",
+                       + xlab="AGE", ylab="FAT PERCENTAGE")
 
          # regression line (FAT_PER~AGE)
-	> abline(lm(FAT_PER~AGE), col="red") 
+  	> abline(lm(FAT_PER~AGE), col="red") 
 
           # lowess line (AGE,FAT_PER)
-	> lines(lowess(FAT_PER~AGE), col="blue")
+	 > lines(lowess(FAT_PER~AGE), col="blue")
 
-	> plot(SORT_AGE, SORT_FAT, main="QQ PLOT AGE VS FAT%", xlab="AGE", ylab="FAT PERCENTAGE")
+	 > plot(SORT_AGE, SORT_FAT, main="QQ PLOT AGE VS FAT%",
+                 + xlab="AGE", ylab="FAT PERCENTAGE")
 
          # regression line (SORT_FAT_PER~SORT_AGE)
-	> abline(lm(SORT_FAT~SORT_AGE), col="red")
+ 	> abline(lm(SORT_FAT~SORT_AGE), col="red")
 
           # lowess line (SORT_AGE,SORT_FAT_PER)
 	> lines(lowess(SORT_FAT~SORT_AGE), col="blue") 
 
 	> dist(rbind(x, y), method = "euclidean")
+
 **RESULTS**
 
 ![SCATTER_PLOT](https://lh5.googleusercontent.com/nsFjy_LkVOUMvF7VAnqsJiMxcL51KJaDFV4U70JwRsVUtFKeOnbLixXRB5-6HfQnaiOGFv9bAT4=w1255-h574)
 
 ![QQ_PLOT](https://lh6.googleusercontent.com/EVG_NINJ4ydhLh0wcA2hfYhCfQJFD5xiwPla_HXi1tHrDqOX93sfeAOlH5xfon5vd0n9ttS6_CM=w1255-h574)
+
 #### Exercise 2.6
 
 **R CODE**
 
-        > i <- c(5, 1,22, 7)
+        >  i <- c(5, 1,22, 7)
 	>  j <- c(10, 0, 20, 4)
 	>  dist(rbind(i, j), method = "euclidean")
-	
 	         i
 	j 6.244998
 	
 	> dist(rbind(i, j), method = "manhattan")
-	
 	   i
 	j 11
 	
 	> dist(rbind(i, j), method = "minkowski")
-	
 	         i
 	j 6.244998
 	
 	> dist(rbind(i, j), method = "maximum")
-	
 	  i
 	j 5
 
