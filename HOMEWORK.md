@@ -56,24 +56,15 @@ of several disciplines that strongly influence the development of data mining me
 
 > How is a data warehouse different from a database? How are they similar?
 
---------------------------------------------------
-| No | Sadly        | There is none         |
---------------------------------------------------
-| Except this, which is a poor alternative    |
---------------------------------------------------
-| There really      | should be one              |
---------------------------------------------------
-
-
 Differences|
 ----|----
-Data warehouse | Database|
-DataW| DataB |
+Data warehouse Database|
+DataW  DataB |
 
 Similarities |
 ----|----
-Data warehouse | Database|
-DataW| DataB |
+Data warehouse Database|
+DataW DataB |
 
 
 
