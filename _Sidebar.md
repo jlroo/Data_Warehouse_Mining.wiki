@@ -1,4 +1,4 @@
 MENU | 
 ---|---
-[CHAPTER 1](Class-Notes#chapter-1)|
-[CHAPTER 2](Class-Notes#chapter-2)|
+[CHAPTER 1](HOMEWORK#chapter-1)|
+[CHAPTER 2](HOMEWORK#chapter-2)|
