@@ -237,16 +237,29 @@ Suppose that a hospital tested the age and body fat data for 18 randomly selecte
   (c) Draw a scatter plot and a q-q plot based on these two variables.
 
 **R CODE**
-	> AGE <-c(23,23,27,27,39,41,47,49,50,52,54,54,56,57,58,58,60,61)
-	> FAT_PER<-c(9.5,26.5,7.8,17.8,31.4,25.9,27.4,27.2,31.2,34.6,42.5,28.8,33.4,30.2,34.1,32.9,41.2,35.7)
+	> AGE <-c(23,23,27,27,39,41,47,49,50,52,
+		+ 54,54,56,57,58,58,60,61)
+		
+	> FAT_PER<-c(9.5,26.5,7.8,17.8,31.4,25.9,27.4,27.2,
+		+ 31.2,34.6,42.5,28.8,33.4,30.2,34.1,32.9,41.2,35.7)
+		
 	> plot(AGE, FAT_PER, main="SCATTER PLOT AGE VS FAT%", xlab="AGE", ylab="FAT PERCENTAGE")
-	> abline(lm(FAT_PER~AGE), col="red") # regression line (FAT_PER~AGE)
-	> lines(lowess(FAT_PER~AGE), col="blue") # lowess line (AGE,FAT_PER)
-	> plot(SORT_AGE, SORT_FAT, main="QQ PLOT AGE VS FAT%", xlab="AGE", ylab="FAT PERCENTAGE")
-	> abline(lm(SORT_FAT~SORT_AGE), col="red") # regression line (SORT_FAT_PER~SORT_AGE)
-	> lines(lowess(SORT_FAT~SORT_AGE), col="blue") # lowess line (SORT_AGE,SORT_FAT_PER)
-	> dist(rbind(x, y), method = "euclidean")
 
+         # regression line (FAT_PER~AGE)
+	> abline(lm(FAT_PER~AGE), col="red") 
+
+          # lowess line (AGE,FAT_PER)
+	> lines(lowess(FAT_PER~AGE), col="blue")
+
+	> plot(SORT_AGE, SORT_FAT, main="QQ PLOT AGE VS FAT%", xlab="AGE", ylab="FAT PERCENTAGE")
+
+         # regression line (SORT_FAT_PER~SORT_AGE)
+	> abline(lm(SORT_FAT~SORT_AGE), col="red")
+
+          # lowess line (SORT_AGE,SORT_FAT_PER)
+	> lines(lowess(SORT_FAT~SORT_AGE), col="blue") 
+
+	> dist(rbind(x, y), method = "euclidean")
 **RESULTS**
 
 ![SCATTER_PLOT](https://lh5.googleusercontent.com/nsFjy_LkVOUMvF7VAnqsJiMxcL51KJaDFV4U70JwRsVUtFKeOnbLixXRB5-6HfQnaiOGFv9bAT4=w1255-h574)
@@ -256,23 +269,27 @@ Suppose that a hospital tested the age and body fat data for 18 randomly selecte
 
 **R CODE**
 
-	>  i <- c(5, 1,22, 7)
+        > i <- c(5, 1,22, 7)
 	>  j <- c(10, 0, 20, 4)
 	>  dist(rbind(i, j), method = "euclidean")
-	         **i**
-	**j*8 6.244998
 	
-	>  dist(rbind(i, j), method = "manhattan")
-	   **i**
-	**j** 11
+	         i
+	j 6.244998
 	
-	>  dist(rbind(i, j), method = "minkowski")
-	         **i**
-	**j** 6.244998
+	> dist(rbind(i, j), method = "manhattan")
 	
-	>  dist(rbind(i, j), method = "maximum")
-	  **i**
-	**j** 5
+	   i
+	j 11
+	
+	> dist(rbind(i, j), method = "minkowski")
+	
+	         i
+	j 6.244998
+	
+	> dist(rbind(i, j), method = "maximum")
+	
+	  i
+	j 5
 
 **RESULTS**
 
