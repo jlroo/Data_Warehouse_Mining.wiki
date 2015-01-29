@@ -9,9 +9,13 @@ CHAPTERS|
 ### Exercise 1.1
 
 **What is data mining? In your answer, address the following:**
+
 **(a) Is it another hype?**
+
 **(b) Is it a simple transformation or application of technology developed from databases, statistics, machine learning, and pattern recognition?**
+
 **(c) We have presented a view that data mining is the result of the evolution of database technology. Do you think that data mining is also the result of the evolution of machine learning research? Can you present such views based on the historical progress of this discipline? Address the same for the fields of statistics and pattern recognition.**
+
 **(d) Describe the steps involved in data mining when viewed as a process of knowledge discovery.**
 
 **ANSWER**
@@ -39,11 +43,9 @@ This is a field that incorporated different techniques during the process to obt
 Similarities between a data warehouse and a database: Both are repositories of information, storing huge
 amounts of persistent data.
 
-
-Differences between Data warehouse and Database|
----|---
-Information from different periods of time that as a common schema for easy analysis and decision making.
-Represents the current status of the data being stored. This data is interrelated and their schema might be different depending of the type of information being stored.|
+Differences between Data warehouse and Database |
+---|--- 
+Information from different periods of time that as a common schema for easy analysis and decision making. Represents the current status of the data being stored.This data is interrelated and their schema might be different depending of the type of information being stored. |
 
 Similarities between Data warehouse and Database|
 ---|---
