@@ -61,46 +61,20 @@ Both are a repository (central location) in which data is stored constantly and 
 **Discrimination:** Compares general characteristics of the target population or sample with a contrary population or sample to the target one.
 * Users that like to use their mobile phones in Loud and users that like to use their phone is silent.
 
-**Association Analysis**
-*
+**Correlation/Association Analysis:** Is determine by the association of attribute and/or values that have a common frequency in a given data set. 
+* A survey showing that people that own two smartphones also own a Home theater system. 
 
-**Correlation analysis**
-*
+**Classification:** Is can be define as a set of models/functions that describe/distinguish different types of data and concepts
+* When a data set is missing  numerical values we can still use classification methods to gain insides of that particular data set.
 
-**Classification**
-*
+**Regression:** Is an statistical process for estimating the relationships among variables. There are many techniques for modeling and analyzing multiple variables (Dependent VS Independent variable).
+* We can use regression when calculating the mileage per gallon of a new hybrid car.
 
-**Regression**
-*
+**Clustering:** I a way to analyzes data objects disregarding preconceive ideas about it. The data is can be clustered/grouped in different ways one is by maximizing the intraclass similarity and one other by minimizing the interclass similarity.
+* In marketing research cluster analysis is widely as it helps to segment consumers into groups making the analysis process more focus and reliable.
 
-**Clustering**
-*
-
-**Outlier analysis**
-*
- 
-
-• Association is the discovery of association rules showing attribute-value conditions that occur fre-
-quently together in a given set of data. For example, a data mining system may find association rules
-like
-major(X, “computing science””) ⇒ owns(X, “personal computer”) [support = 12%, confidence = 98%]
-where X is a variable representing a student. The rule indicates that of the students under study,
-12% (support) major in computing science and own a personal computer. There is a 98% probability
-(confidence, or certainty) that a student in this group owns a personal computer.
-• Classification differs from prediction in that the former is to construct a set of models (or functions)
-that describe and distinguish data class or concepts, whereas the latter is to predict some missing or
-unavailable, and often numerical, data values. Their similarity is that they are both tools for prediction:
-Classification is used for predicting the class label of data objects and prediction is typically used for
-predicting missing numerical data values.
-• Clustering analyzes data objects without consulting a known class label. The objects are clustered
-or grouped based on the principle of maximizing the intraclass similarity and minimizing the interclass
-similarity. Each cluster that is formed can be viewed as a class of objects. Clustering can also facilitate
-taxonomy formation, that is, the organization of observations into a hierarchy of classes that group
-similar events together.
-• Data evolution analysis describes and models regularities or trends for objects whose behavior
-changes over time. Although this may include characterization, discrimination, association, classifi-
-cation, or clustering of time-related data, distinct features of such an analysis include time-series data
-analysis, sequence or periodicity pattern matching, and similarity-based data analysis.
+**Outlier analysis:** Is an observation that deviates drastically from the other observations in the population/sample.
+* An outlier may indicate bad data, either a mistake made during the data entry of software problems also outliers may be due to random variation in the sample and in some cases they are very important in order to prove or disprove theories.  
 
 #### Exercise 1.4
 
