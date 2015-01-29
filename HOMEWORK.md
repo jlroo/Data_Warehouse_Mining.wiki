@@ -147,7 +147,6 @@ have to merge in order to gain insides of these interactions between multiple th
 IoT (Internet of things) is the interconnection of uniquely identifiable embedded computing devices within the existing Internet infrastructure. (Sources: http://www.cisco.com/web/solutions/trends/iot/overview.html)
 
 ## Chapter 2
-
 #### Exercise 2.2
 
 Suppose that the data for analysis includes the attribute age. The age values for the data tuples are (in increasing order) 
@@ -155,13 +154,13 @@ Suppose that the data for analysis includes the attribute age. The age values fo
 19, 20, 20, 23, 25, 25, 29, 29, 29, 29, 33, 35,
 35, 38, 38, 38, 40, 42, 46, 48, 53, 75, 79, 80
 
-(a) What is the mean of the data?What is the median?
-(b) What is the mode of the data? Comment on the data’s modality (i.e., bimodal,trimodal, etc.).
-(c) What is the midrange of the data?
-(d) Can you find (roughly) the first quartile (Q1) and the third quartile (Q3) of the data?
-(e) Give the five-number summary of the data.
-(f) Show a boxplot of the data.
-(g) How is a quantile–quantile plot different from a quantile plot?
+**(a)** What is the mean of the data?What is the median?
+**(b)** What is the mode of the data? Comment on the data’s modality (i.e., bimodal,trimodal, etc.).
+**(c)** What is the midrange of the data?
+**(d)** Can you find (roughly) the first quartile (Q1) and the third quartile (Q3) of the data?
+**(e)** Give the five-number summary of the data.
+**(f)** Show a boxplot of the data.
+**(g)** How is a quantile–quantile plot different from a quantile plot?
 
 **R CODE**
 
@@ -194,18 +193,18 @@ Time (in minutes) | Freq. |	Rel.  Freq. |	Cum Freq.|
 30 or more |	4 | 	0.02 |	1 |
 TOTAL = 200 | | | |
  	
-a.What is the width of each class?		
-b.How many sessions in the sample?		
-c.What is the relative frequency of sessions 15 but less than 20?		
-d.What is the cumulative frequency of sessions 15 but less than 20?		
-e.In what class does the median occur?		
-f.Compute an approximate median.		
+**a.** What is the width of each class?		
+**b.** How many sessions in the sample?		
+**c.** What is the relative frequency of sessions 15 but less than 20?		
+**d.** What is the cumulative frequency of sessions 15 but less than 20?		
+**e.** In what class does the median occur?		
+**f.** Compute an approximate median.		
 
 **R CODE**
-	> DATA2.3<-c(74,44,30,20,14,14,4)
-	> summary(DATA2.3)
-	   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
-	   4.00   14.00   20.00   28.57   37.00   74.00
+		> DATA2.3<-c(74,44,30,20,14,14,4)
+		> summary(DATA2.3)
+		Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+		4.00   14.00   20.00   28.57   37.00   74.00
 	   
 ANSWERS|
 ---|---
@@ -232,9 +231,9 @@ Suppose that a hospital tested the age and body fat data for 18 randomly selecte
 49 |	27.2|60 |41.2|
 50 |	31.2|61 |35.7|
 
-(a) Calculate the mean, median, and standard deviation of age and %fat.
-(b) Draw the boxplots for age and %fat.
-(c) Draw a scatter plot and a q-q plot based on these two variables.
+**(a)** Calculate the mean, median, and standard deviation of age and %fat.
+**(b)** Draw the boxplots for age and %fat.
+**(c)** Draw a scatter plot and a q-q plot based on these two variables.
 
 **R CODE**
 	> AGE <-c(23,23,27,27,39,41,47,49,50,52,
@@ -273,9 +272,9 @@ Suppose that a hospital tested the age and body fat data for 18 randomly selecte
 
 **R CODE**
 
-        >  i <- c(5, 1,22, 7)
-	>  j <- c(10, 0, 20, 4)
-	>  dist(rbind(i, j), method = "euclidean")
+        > i <- c(5, 1,22, 7)
+        > j <- c(10, 0, 20, 4)
+	> dist(rbind(i, j), method = "euclidean")
 	         i
 	j 6.244998
 	
@@ -293,4 +292,4 @@ Suppose that a hospital tested the age and body fat data for 18 randomly selecte
 
 **RESULTS**
 
-![Distance Tables](https://lh6.googleusercontent.com/w4Im_dn11uyzSc1xco2mx98MJ3Xd-PgBx10S-ecMQu4rcQJ_MmaIL9EKFz8v0D7SPq4OKEvPJZU=w1255-h574)
+![Distance Tables](https://lh6.googleusercontent.com/AVtE_vZydsswG2XZ2frlCuEr4f0X6V1Laznpf7pLtUze7chWV7TxCJ6kemKQ1wcwzlJV5SU2CrY=w1255-h574)
