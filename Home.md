@@ -1,8 +1,6 @@
-# Home
-
 ## Quick navigation
 
-About  | Project & Community | Setup Guide | Technical Documentation |
+COMP 300  | Project | Documentation | Algorithms |
 ---|---|---|---|	
-About  | Project & Community | Setup Guide | Technical Documentation |
-Introducing wiki | About the open-source project, | A step-by-step guide  | Detailed technical documentation|
+About  | Project | Notes | Technical Documentation |
+Introduction and syllabus | Data Mining Project | Notes and Homework  | Detailed technical documentation|
