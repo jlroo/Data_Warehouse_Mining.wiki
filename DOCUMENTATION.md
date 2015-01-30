@@ -1,4 +1,5 @@
-# RESOURCES
+## RESOURCES
+------
 **Links to the Affinity Marketing Lab**
 
 1. [Create mining Table Part 1](http://youtu.be/t_Il-0n8-LU)
@@ -12,7 +13,8 @@
 1. [Compare Mining Methods](http://youtu.be/9-9ICmPMVOY)
 1. [Deployment and Thresholds](http://youtu.be/pyKsat2pzSg)
 
-# HOMEWORK
+## HOMEWORK
+-----
 ## Chapter 1
 
 EXERCISES|
