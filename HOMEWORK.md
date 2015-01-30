@@ -1,5 +1,3 @@
-# HOMEWORK 1
-
 EXERCISES|
 ----|----	
 | **CHAPTER 1**:  	[1](#exercise-11), [2](#exercise-12), [3](#exercise-13), [4](#exercise-14), [5](#exercise-15), [6](#exercise-16) |
