@@ -164,7 +164,7 @@ median | mean | SE.mean CI.mean.0.95 | var | std.dev | coef.var |
 ----|----|----|----|----|----|----|
 35.00 | 38.656 | 3.59 | 7.44 | 310.92 | 17.63 | 0.45 |
 
-![BOXPLOT](https://lh3.googleusercontent.com/AHVytuHNJ-DDsi_OaSLG0lRrpl9DUhVZMdM1-oKHt43H0DRQVzlLeM8ltX0jBcR5jqHAaVMP54Q=w1255-h574)
+![BOXPLOT](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/BOXPLOT.png)
 
 **Modality** = values occurring with the greatest frequency.
 In this data we have value 29 as the entry that repeats with greatest frequency. 
@@ -268,9 +268,9 @@ ANSWERS|
 
 **RESULTS**
 
-![SCATTER_PLOT](https://lh5.googleusercontent.com/nsFjy_LkVOUMvF7VAnqsJiMxcL51KJaDFV4U70JwRsVUtFKeOnbLixXRB5-6HfQnaiOGFv9bAT4=w1255-h574)
+![SCATTER_PLOT](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/SCATTER_PLOT.png)
 
-![QQ_PLOT](https://lh6.googleusercontent.com/EVG_NINJ4ydhLh0wcA2hfYhCfQJFD5xiwPla_HXi1tHrDqOX93sfeAOlH5xfon5vd0n9ttS6_CM=w1255-h574)
+![QQ_PLOT](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/QQ_PLOT.png)
 
 ### Exercise 2.6
 
@@ -295,10 +295,10 @@ ANSWERS|
 
 **RESULTS**
 
-![TABLE1](https://lh3.googleusercontent.com/QsPyoa8CPzE_8e3EezUvTGX3Whm-SBkUp7F7mR_D1_csMZ2PYxEmsk__KK2warbQ1pUvkBTKC0o=w1255-h574)
+![TABLE1](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/TABLES_1.png)
 
-![TABLE2](https://lh5.googleusercontent.com/BGSUOUkcNHOzKHZuZuZ0DtRz8qAaXV0omTsFOrLtkORkzzaYVrFzyL0YypqtVbpIya8pyOuxWAk=w1255-h574)
+![TABLE2](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/TABLES_2.png)
 
-![TABLE3](https://lh4.googleusercontent.com/I484EUyVrwdl-Sw9lRJaKyJRveWnNXHtX2Rowbz1bzx9DPQG7oY6Ltw6wSSY4PoiuC8zRl-AEP0=w1255-h574)
+![TABLE3](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/TABLES_3.png)
 
-![TABLE4](https://lh3.googleusercontent.com/jrMRk9JeESfvFtoGB2ffWv3_BCyuUIxvXtXLss3gy-ymzdjB3uNOYIZLOUZeEnCTJ52gaFHW9rw=w1255-h574)
+![TABLE4](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/TABLES_4.png)
