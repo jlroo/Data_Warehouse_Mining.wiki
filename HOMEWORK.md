@@ -1,8 +1,9 @@
+## Chapter 1
+
 EXERCISES|
 ----|----	
-| **CHAPTER 1**:  	[1](#exercise-11), [2](#exercise-12), [3](#exercise-13), [4](#exercise-14), [5](#exercise-15), [6](#exercise-16) |
+| [1](#exercise-11), [2](#exercise-12), [3](#exercise-13), [4](#exercise-14), [5](#exercise-15), [6](#exercise-16) |
 
-## Chapter 1
 ### Exercise 1.1
 
 **What is data mining? In your answer, address the following:**
@@ -121,11 +122,12 @@ Personally I believe that IoT (Internet of things) requires a new type of data m
 > IoT (Internet of things) is the interconnection of uniquely identifiable embedded computing devices within the existing Internet infrastructure. (Sources: http://www.cisco.com/web/solutions/trends/iot/overview.html)
 
 ## Chapter 2
-### Exercise 2.2
 
 EXERCISES|
 ----|----
-| **CHAPTER 2**:	[2](#exercise-22), [3](#exercise-22), [4](#exercise-22), [6](#exercise-26) |
+| [2](#exercise-22), [3](#exercise-22), [4](#exercise-22), [6](#exercise-26) |
+
+### Exercise 2.2
 
 **Suppose that the data for analysis includes the attribute age. The age values for the data tuples are (in increasing order)**
 
