@@ -1,3 +1,3 @@
 
 
-[Home]() | [About]() | [Project]() | [Setup Guide]() | [Technical Docs]() | [http://jlroo.com](http://jlroo.com)
+[Home]() | [About]() | [Project]() | [Guide]() | [ Resources]() | [http://jlroo.com](http://jlroo.com)
