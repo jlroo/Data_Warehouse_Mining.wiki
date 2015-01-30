@@ -1,6 +1,6 @@
 NAVBAR| 
 ---|---
 [ALGORITHMS](DATA-MINING-ALGORITHMS#algorithms)|
-[CLASS NOTES](NOTES#class-notes)|
-[HW 1](HOMEWORK#chapter-1)|
-[HW 2](HOMEWORK#chapter-2)|
+[DOCUMENTATION](DOCUMENTATION)|
+[HW 1](DOCUMENTATION#chapter-1)|
+[HW 2](DOCUMENTATION#chapter-2)|
