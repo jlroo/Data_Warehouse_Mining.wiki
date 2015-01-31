@@ -1,4 +1,4 @@
-#COMP300 Data Warehouse and Mining
+#COMP300                                                      Data Warehouse and Mining
 ### Computer Science Department
 ### Loyola University - Spring 2015
 
