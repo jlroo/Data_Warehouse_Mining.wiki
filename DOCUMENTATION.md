@@ -1,16 +1,16 @@
 ## RESOURCES
 **Links to the Affinity Marketing Lab**
 
-1. [Create mining Table Part 1](http://youtu.be/t_Il-0n8-LU)
-1. [Create Mining Table Part 2](http://youtu.be/q2QfSZggv8E)
-1. [Create Mining Table Part 3](http://youtu.be/STged_KmC-A)
-1. [Create Mining Table Part 4](http://youtu.be/tP_H6yYI-mI)
-1. [Prepare Data for Mining](http://youtu.be/hQ3_SsdQ2ms)
-1. [XValidateWeighted](http://youtu.be/WUwC_O7riGE)
-1. [XValidateBalance](http://youtu.be/admUIKk4peo)
-1. [Create Lift Chart](http://youtu.be/YUgIJqcyXxM)
-1. [Compare Mining Methods](http://youtu.be/9-9ICmPMVOY)
-1. [Deployment and Thresholds](http://youtu.be/pyKsat2pzSg)
+1. <a href="http://youtu.be/t_Il-0n8-LU" target="_blank">Create mining Table Part 1</a>
+1. <a href="http://youtu.be/q2QfSZggv8E" target="_blank">Create Mining Table Part 2</a>
+1. <a href="http://youtu.be/STged_KmC-A" target="_blank">Create Mining Table Part 3</a>
+1. <a href="http://youtu.be/tP_H6yYI-mI" target="_blank">Create Mining Table Part 4</a>
+1. <a href="http://youtu.be/hQ3_SsdQ2ms" target="_blank">Prepare Data for Mining</a>
+1. <a href="http://youtu.be/WUwC_O7riGE" target="_blank">X Validate Weighted</a>
+1. <a href="http://youtu.be/admUIKk4peo" target="_blank">X Validate Balance</a>
+1. <a href="http://youtu.be/YUgIJqcyXxM" target="_blank">Create Lift Chart</a>
+1. <a href="http://youtu.be/9-9ICmPMVOY" target="_blank">Compare Mining Methods</a>
+1. <a href="http://youtu.be/pyKsat2pzSg" target="_blank">Deployment and Thresholds</a>
 
 
 -----
