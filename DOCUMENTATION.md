@@ -15,8 +15,8 @@
 
 -----
 ## HOMEWORK
-## Chapter 1
 
+## Chapter 1
 EXERCISES|
 ----|----	
 | [1](#exercise-11), [2](#exercise-12), [3](#exercise-13), [4](#exercise-14), [5](#exercise-15), [6](#exercise-16) |
@@ -139,7 +139,6 @@ Personally I believe that IoT (Internet of things) requires a new type of data m
 > IoT (Internet of things) is the interconnection of uniquely identifiable embedded computing devices within the existing Internet infrastructure. (Sources: http://www.cisco.com/web/solutions/trends/iot/overview.html)
 
 ## Chapter 2
-
 EXERCISES|
 ----|----
 | [2](#exercise-22), [3](#exercise-22), [4](#exercise-22), [6](#exercise-26) |
@@ -330,12 +329,14 @@ EXERCISES|
 **Data quality can be assessed in terms of several issues, including accuracy, completeness, and consistency. For each of the above three issues, discuss how data quality assessment can depend on the intended use of the data, giving examples. Propose two other dimensions of data quality.**
 
 ### Exercise 3.2
+
 **Describe the methodcs and how they were or could have been implemented in the IRIS dataset.**
 
 ### Exercise 3.3
-**Use the following data:**
 
-**15,19,20,20,23,25,25,29,29,29,29,33,35,35,38,38,38,40,42,46,48,53,75,79**
+**Use the following data:**
+DATA  15,19,20,20,23,25,25,29,29,29,29,33,35,35,38,38,38,40,42,46,48,53,75,79
+
 **Using only the first 24 data entries, Smoothing by bin means, bin-depth of 3**
 
 Sum of Bin | Mean | New Bin |
@@ -351,34 +352,42 @@ Bin 8: | m | new |
 			
 
 ### Exercise 3.4
-**Regarding data integration: **
-**a.  List some domain-specific (e.g., business, scientific, etc., NOT technical) reasons why heterogeneous data sources may require integration. Synonyms, homonyms, formatting issues, levels of granularity, etc.**
-**c.  What is a schema?  What is the difference between static schema integration and partial dynamic integration?**
+
+**Regarding data integration:**
+
+**a. List some domain-specific (e.g., business, scientific, etc., NOT technical) reasons why heterogeneous data sources may require integration. Synonyms, homonyms, formatting issues, levels of granularity, etc.**
+
+**c. What is a schema?  What is the difference between static schema integration and partial dynamic integration?**
+
 **Give one example of when each would be appropriate.**
+
 ### Exercise 3.7
+
 DATA
 15, 19, 20 , 20, 23, 25, 25, 29, 29, 29, 29, 33, 35, 35, 38, 38, 38, 40, 42, 46, 48, 53, 75, 79, 80
-
 
 Normalization by decimal scaling|
 ----|----
 v' =| N |
 
-(Expalin how many decimal places you are using for the scaling.)
+(* Expalin how many decimal places you are using for the scaling.)
 
-d. 
-**Which of the normalization methods would be appropriate for the IRIS dataset?**
+**d. Which of the normalization methods would be appropriate for the IRIS dataset?**
 
 **Discuss one of the numeric attributes, such as PetalWidth.**
+
 **(Consider the limitations of the various methods.)**
+
 **decimal scaling :**
+
 **min-max :**
+
 **z-score :**
 
 ### Exercise 3.11
 
-## Chapter 4:	
 
+## Chapter 4:	
 EXERCISES|
 ----|----
 | [1](#exercise-41), [2](#exercise-42), [3](#exercise-43), [4](#exercise-44),[5](#exercise-45),[6](#exercise-46) |
@@ -391,7 +400,6 @@ EXERCISES|
 ### Exercise 4.6
 
 ## Chapter 5:	
-
 EXERCISES|
 ----|----
 | [1](#exercise-51), [2](#exercise-52), [4](#exercise-54), [6](#exercise-44) |
@@ -402,8 +410,6 @@ EXERCISES|
 ### Exercise 5.6
 
 ## Chapter 6:	
-
-
 EXERCISES|
 ----|----
 | [6](#exercise-66), [14c](#exercise-614c) |
@@ -412,7 +418,6 @@ EXERCISES|
 ### Exercise 6.14c
 
 ## Chapter 7:
-
 EXERCISES|
 ----|----
 | [6](#exercise-76)|
@@ -420,7 +425,6 @@ EXERCISES|
 ### Exercise 7.6
 
 ## Chapter 8:	
-
 EXERCISES|
 ----|----
 | [7](#exercise-87), [12](#exercise-812) |
@@ -429,7 +433,6 @@ EXERCISES|
 ### Exercise 8.12
 
 ## Chapter 9:	
-
 EXERCISES|
 ----|----
 | [1](#exercise-91), [3](#exercise-93), [4](#exercise-94), [6](#exercise-96) |
@@ -440,7 +443,6 @@ EXERCISES|
 ### Exercise 9.6
 
 ## Chapter 10:	
-
 EXERCISES|
 ----|----
 | [1](#exercise-101), [2](#exercise-102), [6](#exercise-106), [10](#exercise-1010) |
