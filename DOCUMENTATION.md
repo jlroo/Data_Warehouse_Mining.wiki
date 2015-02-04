@@ -377,7 +377,12 @@ d.
 
 ### Exercise 3.11
 
-## Chapter 4:	[1](), [2](), [3](), [4](), [5](), [16]()
+## Chapter 4:	
+
+EXERCISES|
+----|----
+| [1](#exercise-41), [2](#exercise-42), [3](#exercise-43), [4](#exercise-44),[5](#exercise-45),[6](#exercise-46) |
+[1](), [2](), [3](), [4](), [5](), [16]()
 
 ### Exercise 4.1
 ### Exercise 4.2
@@ -386,7 +391,12 @@ d.
 ### Exercise 4.5
 ### Exercise 4.6
 
-## Chapter 5:	[1](), [2](), [4](), [6]() 
+## Chapter 5:	
+
+EXERCISES|
+----|----
+| [1](#exercise-51), [2](#exercise-52), [4](#exercise-54), [6](#exercise-44),[56] |
+[1](), [2](), [4](), [6]()
 
 ### Exercise 5.1
 ### Exercise 5.2
