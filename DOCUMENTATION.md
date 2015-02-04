@@ -394,7 +394,7 @@ EXERCISES|
 
 EXERCISES|
 ----|----
-| [1](#exercise-51), [2](#exercise-52), [4](#exercise-54), [6](#exercise-44),[56] |
+| [1](#exercise-51), [2](#exercise-52), [4](#exercise-54), [6](#exercise-44) |
 
 ### Exercise 5.1
 ### Exercise 5.2
@@ -411,7 +411,11 @@ EXERCISES|
 ### Exercise 6.6
 ### Exercise 6.14c
 
-## Chapter 7:	[6]()
+## Chapter 7:
+
+EXERCISES|
+----|----
+| [6](#exercise-76)|
 
 ### Exercise 7.6
 
