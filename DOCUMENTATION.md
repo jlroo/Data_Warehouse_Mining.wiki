@@ -382,7 +382,6 @@ d.
 EXERCISES|
 ----|----
 | [1](#exercise-41), [2](#exercise-42), [3](#exercise-43), [4](#exercise-44),[5](#exercise-45),[6](#exercise-46) |
-[1](), [2](), [3](), [4](), [5](), [16]()
 
 ### Exercise 4.1
 ### Exercise 4.2
@@ -396,14 +395,18 @@ EXERCISES|
 EXERCISES|
 ----|----
 | [1](#exercise-51), [2](#exercise-52), [4](#exercise-54), [6](#exercise-44),[56] |
-[1](), [2](), [4](), [6]()
 
 ### Exercise 5.1
 ### Exercise 5.2
 ### Exercise 5.4
 ### Exercise 5.6
 
-## Chapter 6:	[6.6](), [6.14c]()
+## Chapter 6:	
+
+
+EXERCISES|
+----|----
+| [6](#exercise-66), [14c](#exercise-614c) |
 
 ### Exercise 6.6
 ### Exercise 6.14c
@@ -412,19 +415,31 @@ EXERCISES|
 
 ### Exercise 7.6
 
-## Chapter 8:	[7](), [12]()
+## Chapter 8:	
+
+EXERCISES|
+----|----
+| [7](#exercise-87), [12](#exercise-812) |
 
 ### Exercise 8.7
 ### Exercise 8.12
 
-## Chapter 9:	[1](), [3](), [4](), [6]()
+## Chapter 9:	
+
+EXERCISES|
+----|----
+| [1](#exercise-91), [3](#exercise-93), [4](#exercise-94), [6](#exercise-96) |
 
 ### Exercise 9.1
 ### Exercise 9.3
 ### Exercise 9.4
 ### Exercise 9.6
 
-## Chapter 10:	[1](), [2](), [6](), [10](), [16]()
+## Chapter 10:	
+
+EXERCISES|
+----|----
+| [1](#exercise-101), [2](#exercise-102), [6](#exercise-106), [10](#exercise-1010) |
 
 ### Exercise 10.1
 ### Exercise 10.2
