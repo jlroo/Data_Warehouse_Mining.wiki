@@ -330,13 +330,94 @@ EXERCISES|
 **Data quality can be assessed in terms of several issues, including accuracy, completeness, and consistency. For each of the above three issues, discuss how data quality assessment can depend on the intended use of the data, giving examples. Propose two other dimensions of data quality.**
 
 ### Exercise 3.2
-** Describe the methods and how they were or could have been implemented in the IRIS dataset**
+**Describe the methodcs and how they were or could have been implemented in the IRIS dataset.**
 
 ### Exercise 3.3
 **Use the following data:**
-15, 19, 20, 20,	23, 25, 25, 29,	29, 29, 29, 33, 35, 35, 38, 38,	38, 40, 42, 46,	48
 
+**15,19,20,20,23,25,25,29,29,29,29,33,35,35,38,38,38,40,42,46,48,53,75,79**
+**Using only the first 24 data entries, Smoothing by bin means, bin-depth of 3**
+
+Sum of Bin | Mean | New Bin |
+---|---|---|
+Bin 1: | m | new bin |			
+Bin 2: | m | |	
+Bin 3: | m | |			
+Bin 4: | m | new |			
+Bin 5: | m | new |			
+Bin 6: | m | new |		
+Bin 7: | m | new |		
+Bin 8: | m | new |		
+			
 
 ### Exercise 3.4
+**Regarding data integration: **
+**a.  List some domain-specific (e.g., business, scientific, etc., NOT technical) reasons why heterogeneous data sources may require integration. Synonyms, homonyms, formatting issues, levels of granularity, etc.**
+**c.  What is a schema?  What is the difference between static schema integration and partial dynamic integration?**
+**Give one example of when each would be appropriate.**
 ### Exercise 3.7
+DATA
+15, 19, 20 , 20, 23, 25, 25, 29, 29, 29, 29, 33, 35, 35, 38, 38, 38, 40, 42, 46, 48, 53, 75, 79, 80
+
+
+Normalization by decimal scaling|
+----|----
+v' =| N |
+
+(Expalin how many decimal places you are using for the scaling.)
+
+d. 
+**Which of the normalization methods would be appropriate for the IRIS dataset?**
+
+**Discuss one of the numeric attributes, such as PetalWidth.**
+**(Consider the limitations of the various methods.)**
+**decimal scaling :**
+**min-max :**
+**z-score :**
+
 ### Exercise 3.11
+
+## Chapter 4:	[1](), [2](), [3](), [4](), [5](), [16]()
+
+### Exercise 4.1
+### Exercise 4.2
+### Exercise 4.3
+### Exercise 4.4
+### Exercise 4.5
+### Exercise 4.6
+
+## Chapter 5:	[1](), [2](), [4](), [6]() 
+
+### Exercise 5.1
+### Exercise 5.2
+### Exercise 5.4
+### Exercise 5.6
+
+## Chapter 6:	[6.6](), [6.14c]()
+
+### Exercise 6.6
+### Exercise 6.14c
+
+## Chapter 7:	[6]()
+
+### Exercise 7.6
+
+## Chapter 8:	[7](), [12]()
+
+### Exercise 8.7
+### Exercise 8.12
+
+## Chapter 9:	[1](), [3](), [4](), [6]()
+
+### Exercise 9.1
+### Exercise 9.3
+### Exercise 9.4
+### Exercise 9.6
+
+## Chapter 10:	[1](), [2](), [6](), [10](), [16]()
+
+### Exercise 10.1
+### Exercise 10.2
+### Exercise 10.6
+### Exercise 10.10
+### Exercise 10.16
