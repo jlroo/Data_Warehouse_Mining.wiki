@@ -324,14 +324,18 @@ ANSWERS|
 
 EXERCISES|
 ----|----
-| [1](#exercise-31), [2](#exercise-32), [3](#exercise-33), [4](#exercise-34)[7](#exercise-37)[11](#exercise-311)   |
+| [1](#exercise-31), [2](#exercise-32), [3](#exercise-33), [4](#exercise-34),[7](#exercise-37),[11](#exercise-311) |
 
 ### Exercise 3.1
 **Data quality can be assessed in terms of several issues, including accuracy, completeness, and consistency. For each of the above three issues, discuss how data quality assessment can depend on the intended use of the data, giving examples. Propose two other dimensions of data quality.**
 
 ### Exercise 3.2
 ** Describe the methods and how they were or could have been implemented in the IRIS dataset**
+
 ### Exercise 3.3
+**Use the following data:**
+15, 19, 20, 20,	23, 25, 25, 29,	29, 29, 29, 33, 35, 35, 38, 38,	38, 40, 42, 46,	48
+
 
 ### Exercise 3.4
 ### Exercise 3.7
