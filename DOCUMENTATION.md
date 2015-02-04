@@ -106,7 +106,7 @@ In contrast non data mining method are useful when the information that we need 
 
 Difference between Discrimination and Classification|
 ---|---
-Comparing general features for a population or sample VS contrasting classes of the same population/sammple.|
+Comparing general features for a population or sample VS contrasting classes of the same population/sample.|
 
 Difference between Characterization and Clustering |
 ---|---
@@ -319,3 +319,20 @@ ANSWERS|
 ![TABLE3](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/TABLES_3.png)
 
 ![TABLE4](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/TABLES_4.png)
+
+## Chapter 3
+
+EXERCISES|
+----|----
+| [1](#exercise-31), [2](#exercise-32), [3](#exercise-33), [4](#exercise-34)[7](#exercise-37)[11](#exercise-311)   |
+
+### Exercise 3.1
+**Data quality can be assessed in terms of several issues, including accuracy, completeness, and consistency. For each of the above three issues, discuss how data quality assessment can depend on the intended use of the data, giving examples. Propose two other dimensions of data quality.**
+
+### Exercise 3.2
+** Describe the methods and how they were or could have been implemented in the IRIS dataset**
+### Exercise 3.3
+
+### Exercise 3.4
+### Exercise 3.7
+### Exercise 3.11
