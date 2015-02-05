@@ -346,8 +346,7 @@ EXERCISES|
 
 ### Exercise 3.3
 
-**Use the following data:**
-DATA  15,19,20,20,23,25,25,29,29,29,29,33,35,35,38,38,38,40,42,46,48,53,75,79
+**Use the following data:** 15,19,20,20,23,25,25,29,29,29,29,33,35,35,38,38,38,40,42,46,48,53,75,79
 
 **Using only the first 24 data entries, Smoothing by bin means, bin-depth of 3**
 
