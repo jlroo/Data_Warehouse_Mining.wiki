@@ -423,11 +423,108 @@ EXERCISES|
 | [1](#exercise-41), [2](#exercise-42), [3](#exercise-43), [4](#exercise-44),[5](#exercise-45),[6](#exercise-46) |
 
 ### Exercise 4.1
+
+**State why, for the integration of multiple heterogeneous information sources, many
+companies in industry prefer the update-driven approach (which constructs and uses
+data warehouses), rather than the query-driven approach (which applies wrappers and
+integrators).** 
+
+**Describe situations where the query-driven approach is preferable to the update-driven approach.**
+
 ### Exercise 4.2
+
+*8Briefly compare the following concepts. You may use an example to explain your
+point(s).**
+
+**(a) Snowflake schema, fact constellation, starnet query model**
+
+**(b) Data cleaning, data transformation, refresh**
+
+**(c) Discovery-driven cube, multifeature cube, virtual warehouse**
+
 ### Exercise 4.3
+**Consider the following situation:**
+
+**Shipping costs can vary, even for the same item, depending on the inventory warehouse from which the product is shipped.  Therefore, for each sale, the data warehouse must store the sales amount, units sold and shipping cost for the specific product, vendor and warehouse combination of that specific sale.**
+
+**The following attributes are being stored in the data warehouse for each sale (sales amount, unit sold, shipping cost).**
+
+For each Vendor | For each Product
+---|---|
+Vendor ID#|Prouct SKU#|
+Vendor Name|Prodcuct Description|
+Vendor Type|Product Category|
+|  |Category Manager|
+
+For each Warehouse
+---|---
+Warehouse Key|
+Warehouse Name|	
+Street Address|	
+City|
+State|	
+Zip Code|
+
+**Construct a star-schema and a snowflake schema for this data warehouse.**
+						
+**Determine the keys, and construct new keys as you extract additional entities for the snowflake schema.**
+
+
 ### Exercise 4.4
+
+**Suppose that a data warehouse for Big University consists of the four dimensions student, course, semester, and instructor, and two measures count and avg grade. At the lowest conceptual level (e.g., for a given student, course, semester, and instructor combination), the avg grade measure stores the actual course grade of the student. At higher conceptual levels, avg grade stores the average grade for the given combination.**
+
+**Part-a (the snowflake schema) is completed below.**
+
+![img4.4]()
+
+**Using this schema, starting with the base cuboid [student, course, semester, instructor], what specific OLAP operations (e.g., roll up from semester to year) should one perform in order to list the following:**
+
+1. to list the average grade for all of my students (my instructor_id is 007)
+1. to list the average grade for all CS majors  
+1. to list the average grade for all CS majors in 2012
+1. to list the average grade of English courses for each student
+1. to list the average grade of English courses for all students
+1. to list the average grade for each student in the year 2012
+1. to list the average grade for all students in the year 2012
+
 ### Exercise 4.5
+
+**Suppose that a data warehouse consists of the four dimensions date, spectator, location, and game, and the two measures count and charge, where charge is the fare that a spectator pays when watching a game on a given date. Spectators may be students, adults, or seniors, with each category having its own charge rate.(Given the Star schema below.)**	
+	
+**a. Given the dimensions shown in the star schema, give an example of a concept hierarchy? This may be a dimension, or even parts of a dimension. (Given:  Spectator status is indeed hierarchical--so don't use that as an example.)**
+
+**b. Give an example of a dimension that most likely has attributes that are not part of a concept hierarchy.**
+
+**c. Starting with the base cuboid [date, spectator, location, game], what specific OLAP operations should one perform in order to list the total charge paid in the year 2012?**
+
+**d. Starting with the base cuboid [date, spectator, location, game], what specific OLAP operations should one perform in order to list the total charge paid by adult Chicagoans in the year 2012?**
+
 ### Exercise 4.6
+
+**A data warehouse can be modeled by either a star schema or a snowflake schema. Briefly describe the similarities and the differences of the two models, and then analyze their advantages and disadvantages with regard to one another. Give your opinion of which might be more empirically useful and state the reasons behind your answer.**
+
+**Answer the questions in the text, but use as an example the 3-D data cube shown in Figure 4.3 on p. 138. That is the same as the left-most cuboid in Figure 4.4, but without the dimension of Supplier. Although the book states that Fig 4.3 is not a base cuboid (rather, they state it is a cuboid summarized by Supplier), it displays the same data as the first base cuboid in Figure 4.4. So for the purposes of this assignment, treat Fig 4.3 as a base cuboid.**						
+									
+**A data cube, C, has n dimensions, and each dimension has exactly p distinct values in the base cuboid.
+Assume that there are no concept hierarchies associated with the dimensions. For our example, n=3 and p=4**							
+									
+**a. What is the maximum number of cells possible in the base cuboid? (To visualize, the cuboid is pictured in Figure 4.3.)**	
+						
+**b. What is the minimum number of cells possible in the base cuboid? Give an example, listing those cells that constitute an example of a minimum number. For instance, cells (1,1,1) (1,1,2), (1,1,3) and (1,1,4)   (This is an incorrect example.) Then, give the values of those cells.  For instance, (Q1, home entertainment, Vancouver) (from Fig. 4.3).**
+								
+**c. What is the maximum number of cells possible (including both base cells and aggregate cells) in the data cube, C?** 
+
+**Again, using the example of Figure 4.3, what is the maximum number of cells?**
+
+**How many cells in the base cuboid?**
+
+**How many cells in the 3-D cuboids? How many cells in the 2-D cuboids?**
+
+**How many cells in the 1-D cuboids? How many cells in the Apex?**
+
+**d. What is the minimum number of cells possible in the data cube, C?**
+
 
 ## Chapter 5:	
 EXERCISES|
