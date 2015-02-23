@@ -8,3 +8,5 @@ NAVBAR|
 [HW 2](DOCUMENTATION#chapter-2)|
 [HW 3](DOCUMENTATION#chapter-3)|
 [HW 4](DOCUMENTATION#chapter-4)|
+[HW 5](DOCUMENTATION#chapter-5)|
+[HW 6](DOCUMENTATION#chapter-6)|
