@@ -532,9 +532,66 @@ EXERCISES|
 | [1](#exercise-51), [2](#exercise-52), [4](#exercise-54), [6](#exercise-44) |
 
 ### Exercise 5.1
+
+**Consider a base cuboid of 4 dimensions with 3 base cells:**
+
+base cell c1 | base cell c2 | base cell c3 |
+---|---|---|
+(a1, a2, a3, d4) | (a1, b2, b3, d4) | (c1, b2, a3, d4)|
+
+**a.  How many non-empty cuboids will a full data cube contain?**
+**b.  How many non-empty aggregate (i.e. nonbase) cells will a full cube contain?**
+**c.  How many nonempty aggregate cells will an iceberg cube contain?**
+
+**NOTES:**
+ 
+**1.  Notice that there is one overlapped element across all 3 cells.**
+
+**2.  Notice that there is one additional overlapped elements between cell 1 and cell 3.**
+
+**3.  Notice that there is 1 additional (single overlapped) element between cell 2 and cell 3.**
+
+**4.  Notcie that there is 1 additional (single overlapped) element between cell 1 and cell 2.**
+
+**A good way to proceed might be:**
+
+**1.  How many double overlapped cells are there?**
+
+**2.  How many single overlapped should be subtracted for overlaps between cell2 and cell3?**
+
+**3.  Now consider Cell1 and Cell2.  If you were considering them separately, just those two cells, how many overlapped cells would there be (they have 3 elements in common)?**
+
+**So how many would you subtract? But wait!!!  You already subtracted some of those, because they are double overlapps. So how many do you have left to subtract?**
+
+**4.  Now consider Cell1 and Cell 3…**
+
+**Even if you generate all of the cells, and highlight them to show the overlaps, answer the 
+questions in the steps above, so that I know that you understand why.**
+
 ### Exercise 5.2
+
+**There are several typical cube computation methods, such as MultiWay [ZDN97], BUC[BR99], and Star-Cubing [XHLW03]. Briefly describe these three methods (i.e., use one or two lines to outline the key points), and compare their feasibility and performance under the following conditions:**
+
 ### Exercise 5.4
+
+**Suppose that a base cuboid has three dimensions, A, B, C, with the following number of cells:**
+
+**|A| =500, |B| = 5000, and |C| = 50.**
+
+**Suppose that each dimension is evenly partitioned into 5 equal-size portions for chunking.**
+
+**a.Assuming each dimension has only one level, draw the complete lattice of the cube.**
+
+
 ### Exercise 5.6
+
+**Suppose that there are only 2 base cells in a 50-dimensional base cuboid:**
+
+**{(a1, a2, a3,a4 …., a49, a50), (a1, a2, a3, b4, ….. , b49, b50)}**
+
+**Compute the # of non-empty aggregate cells.**
+
+**List the overlapped cells.**
 
 ## Chapter 6:	
 EXERCISES|
@@ -542,7 +599,68 @@ EXERCISES|
 | [6](#exercise-66), [14c](#exercise-614c) |
 
 ### Exercise 6.6
+
+Problem 6.6  Find frequent itemsets, using both apriori and FP-tree					
+For apriori:  show each C_k an L_k, as demonstrated in class					
+For FP:  show each tree iteration						
+					
+T100	{S,T,A,N,D}				min_sup = 60%
+T200	{M,A,N,E,S}				60% of 5 transactions = 3
+T300	{M, E,N,D,S}				
+T400	{S,A,D,L,Y}				
+T500	{S,A,N,D,M}				
+					
+Create the strong association rules that can be inferred from L_2.					
+Create the strong assocation rules for set SOR.					
+To create association rules where min_sup = 60% and min_conf = 80%:					
+					
+For each set, L,  generate all non-empty sets.  For each non-empty subset, s:					
+					
+•	support_count is simply how often it appears in the list.				
+•	support is support_count over total # of transactions.				
+•	confidence = support_count(L) / support_count (s)				
+	BTW, this is P(Y and K)/ P(K).  It's conditional probability...				
+	More precisely, it's also P(Y U K)/P(K)				
+
 ### Exercise 6.14c
+
+Compute the Chi-Square statistic.  
+
+1.  Add a totals row and column to your contingency table.
+2.  Create a new contingency table with the expected frequencies.
+3.  What is the chi-square critical value?
+3.  Compute the chi-square statistic.
+4.  What is your conclusion regarding indepenence?
+
+Compare several pattern evaluation measures.  Refer to Table 6.9 on page 269.  
+
+1.  Using the data from this problem  complete one row of a table similar to the one on p. 269.
+2.  Interpret your results.
+
+It will help, if you complete the following statistics first:
+
+	P(Hamburgers):
+	P(Hot Dogs):
+	P(Hamburgers|HotDogs):
+	P(HotDogs|Hamburgers):
+
+When your book shows your formulae for P(A|B) and so forth:
+Event A will be "Hamburgers" and Event B will be "Hot Dogs".
+
+Once your contingency table is complete, and you have also computing the above conditional probabilities:
+It is probably easier to use the formulae that express the measurement in terms of conditional probabilites.
+These are bolded and blue below:
+
+all_conf =  sup(Hamburgers U Hot Dogs)/Max(sup(Hamburgers), sup(Hot Dogs))			
+all_conf = min[P(A|B,P(B|A)			
+lift = P(Hamburgers U Hot Dogs)/P(hot dog) P(hamburgers)			
+lift = P(B|A)/P(B)			
+max_confidence = 	max( sup(ab)/sup(a), sup(ab)/sup(b) )		
+max_confidence = 	MAX[PA|B),P(B|A)]		
+Kulczynski = sup(ab)/2 *  (1/sup(a) + 1/sup(b) )			
+Kulczynski = 1/2[PA|B)+P(B|A)]			
+cosine = sup(ab)/sqrt(sup(a) * sup(b))			
+cosine = SQRT[P(A|B) * P(B|A)]			
 
 ## Chapter 7:
 EXERCISES|
