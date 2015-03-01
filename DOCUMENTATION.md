@@ -486,13 +486,22 @@ Zip Code|
 
 **Using this schema, starting with the base cuboid [student, course, semester, instructor], what specific OLAP operations (e.g., roll up from semester to year) should one perform in order to list the following:**
 
-1. to list the average grade for all of my students (my instructor_id is 007)
-1. to list the average grade for all CS majors  
-1. to list the average grade for all CS majors in 2012
-1. to list the average grade of English courses for each student
-1. to list the average grade of English courses for all students
-1. to list the average grade for each student in the year 2012
-1. to list the average grade for all students in the year 2012
+1. **To list the average grade for all of my students (my instructor_id is 007)**
+1. **To list the average grade for all CS majors**  
+1. **To list the average grade for all CS majors in 2012**
+1. **To list the average grade of English courses for each student**
+1. **To list the average grade of English courses for all students**
+1. **To list the average grade for each student in the year 2012**
+1. **To list the average grade for all students in the year 2012**
+
+(b) 
+Starting with the base cuboid [student, course, semester, instructor]
+1. roll-up on course from (course_key) to major
+2. roll-up on student from (student_key)    to university
+3. Dice on course, student with department =”CS” and university=”Big University”
+4. Drill-down on student from university to student name
+(c) The cube will contain 54=625 cuboids.
+
 
 ### Exercise 4.5
 
