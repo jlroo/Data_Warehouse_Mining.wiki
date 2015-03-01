@@ -424,25 +424,31 @@ EXERCISES|
 
 ### Exercise 4.1
 
-**State why, for the integration of multiple heterogeneous information sources, many
-companies in industry prefer the update-driven approach (which constructs and uses
-data warehouses), rather than the query-driven approach (which applies wrappers and
-integrators).** 
+**State why, for the integration of multiple heterogeneous information sources, many companies in industry prefer the update-driven approach (which constructs and uses data warehouses), rather than the query-driven approach (which applies wrappers and integrators).** 
 
 **Describe situations where the query-driven approach is preferable to the update-driven approach.**
 
+**ANSWER**
+For decision-making queries and frequently asked queries, the update-driven approach is more preferable. This is because expensive data integration and aggregate computation are done before query processing time. For the data collected in multiple heterogeneous databases to be used in decision-making processes, any semantic heterogeneity problems among multiple databases must be analyzed and solved so that the data can be integrated and summarized. If the query-driven approach is employed, these queries will be translated into multiple (often complex) queries for each individual database. The translated queries will compete for resources with the activities at the local sites, thus degrading their performance. In addition, these queries will generate a complex answer set, which will require further ﬁltering and integration. Thus, the query-driven approach is, in general, inefficient and expensive. The update-driven approach employed in data warehousing is faster and more efficient since most of the queries needed could be done off-line. For queries that either are used rarely, reference the most current data, and/or do not require aggregations, the query-driven approach is preferable over the update-driven approach. In this case, it may not be justiﬁable for an organization to pay the heavy expenses of building and maintaining a data warehouse if only a small number and/or relatively small-sized databases are used. This is also the case if the queriesrely on the current data because data warehouses do not contain the most current information 
+
 ### Exercise 4.2
 
-*8Briefly compare the following concepts. You may use an example to explain your
-point(s).**
+**Briefly compare the following concepts. You may use an example to explain your point(s).**
 
 **(a) Snowflake schema, fact constellation, starnet query model**
 
+The snowﬂake schema and fact constellation are both variants of the star schema model, which consists of a fact table and a set of dimension tables; the snowﬂake schema contains some normalized dimension tables, whereas the fact constellation contains a set of fact tables that share some common dimension tables. A starnet query model is a query model (not a schema model), which consists of a set of radial lines emanating from a central point. Each radial line represents one dimension and each point (called a “footprint”) along the line represents a level of the dimension. Each step away from the center represents the stepping down of a concept hierarchy of the dimension. The starnet query model, as suggested by its name, is used for querying and provides users with a global view of OLAP operations.
+
 **(b) Data cleaning, data transformation, refresh**
+
+Data cleaning is the process of detecting errors in the data and rectifying them when possible. Data transformation is the process of converting the data from heterogeneous sources to a uniﬁed data warehouse format or semantics. Refresh is the function propagating the updates from the data sources to the warehouse.
 
 **(c) Discovery-driven cube, multifeature cube, virtual warehouse**
 
+An enterprise warehouse collects all of the information about subjects spanning the entire organization, whereas a data mart contains a subset of corporate-wide data that is of value to a speciﬁc group of users. An enterprise warehouse provides corporate-wide data integration, usually from one or more operational systems or external information providers, and is cross-functional in scope, whereas the data mart is conﬁned to speciﬁc selected subjects (such as customer, item, and sales for a marketing data mart). An enterprise warehouse typically contains detailed data as well as summarized data, whereas the data in a data mart tend to be summarized. An enterprise data warehouse may be implemented on traditional mainframes, computer superservers, or parallel architecture platforms, while data marts are usually implemented on low-cost departmental servers that are UNIX/LINUX- or Windows-based. The implementation cycle of an enterprise warehouse may take months or years, whereas that of a data mart is more likely to be measured in weeks. A virtual warehouse is a set of views over operational databases. For eﬃcient query processing, only some of the possible summary views may be materialized. A virtual warehouse is easy to build but requires excess capacity on operational database servers.
+
 ### Exercise 4.3
+
 **Consider the following situation:**
 
 **Shipping costs can vary, even for the same item, depending on the inventory warehouse from which the product is shipped.  Therefore, for each sale, the data warehouse must store the sales amount, units sold and shipping cost for the specific product, vendor and warehouse combination of that specific sale.**
