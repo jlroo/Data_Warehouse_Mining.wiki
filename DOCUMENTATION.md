@@ -482,7 +482,7 @@ Zip Code|
 
 **Part-a (the snowflake schema) is completed below.**
 
-![img4.4]()
+![img4.4](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/snowflake.png)
 
 **Using this schema, starting with the base cuboid [student, course, semester, instructor], what specific OLAP operations (e.g., roll up from semester to year) should one perform in order to list the following:**
 
