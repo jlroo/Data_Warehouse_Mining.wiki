@@ -535,7 +535,9 @@ drill down on student from university|
 ### Exercise 4.5
 
 **Suppose that a data warehouse consists of the four dimensions date, spectator, location, and game, and the two measures count and charge, where charge is the fare that a spectator pays when watching a game on a given date. Spectators may be students, adults, or seniors, with each category having its own charge rate.(Given the Star schema below.)**	
-	
+
+![img4.4](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/STAR_SCHEMA.png)
+
 **a. Given the dimensions shown in the star schema, give an example of a concept hierarchy? This may be a dimension, or even parts of a dimension. (Given:  Spectator status is indeed hierarchical--so don't use that as an example.)**
 
 **b. Give an example of a dimension that most likely has attributes that are not part of a concept hierarchy.**
