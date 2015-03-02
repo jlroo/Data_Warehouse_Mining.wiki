@@ -475,33 +475,62 @@ Zip Code|
 						
 **Determine the keys, and construct new keys as you extract additional entities for the snowflake schema.**
 
-
 ### Exercise 4.4
 
 **Suppose that a data warehouse for Big University consists of the four dimensions student, course, semester, and instructor, and two measures count and avg grade. At the lowest conceptual level (e.g., for a given student, course, semester, and instructor combination), the avg grade measure stores the actual course grade of the student. At higher conceptual levels, avg grade stores the average grade for the given combination.**
 
 **Part-a (the snowflake schema) is completed below.**
 
-![img4.4](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/snowflake.png)
+![img4.4](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/CS_TABLE.png)
 
 **Using this schema, starting with the base cuboid [student, course, semester, instructor], what specific OLAP operations (e.g., roll up from semester to year) should one perform in order to list the following:**
 
-1. **To list the average grade for all of my students (my instructor_id is 007)**
-1. **To list the average grade for all CS majors**  
-1. **To list the average grade for all CS majors in 2012**
-1. **To list the average grade of English courses for each student**
-1. **To list the average grade of English courses for all students**
-1. **To list the average grade for each student in the year 2012**
-1. **To list the average grade for all students in the year 2012**
+To list the average grade for all of my students (my instructor_id is 007)|
+---|---
+Roll up course -> department -> student_id ->university|
+Roll up instructor_id -> rank -> student_id ->university|
+dice on course, student , intructor with department=CS, university=loyola,instructor_id=007|
+drill down on student from university to student_name|
 
-(b) 
-Starting with the base cuboid [student, course, semester, instructor]
-1. roll-up on course from (course_key) to major
-2. roll-up on student from (student_key)    to university
-3. Dice on course, student with department =”CS” and university=”Big University”
-4. Drill-down on student from university to student name
-(c) The cube will contain 54=625 cuboids.
+To list the average grade for all CS majors|
+---|---
+Roll up course -> department -> student_id ->university|
+dice on course, student , with department=CS, university=loyola|
+drill down on student from university to major|
 
+To list the average grade for all CS majors in 2012|
+---|---
+Roll up course -> department -> student_id ->university|
+Roll up semester_id -> year|
+dice on course, student, year , with department=CS, university=loyola, year=2012|
+drill down on student from university to major|
+
+To list the average grade of English courses for each student|
+---|---
+Roll up course -> department -> student_id ->university|
+dice on course, student , with course_name=English university=loyola|
+drill down on student from university to student_name|
+
+To list the average grade of English courses for all students|
+---|---
+Roll up course -> department -> student_id ->university|
+dice on course, student , with course_name=English university=loyola|
+drill down on course from department to course_name|
+
+To list the average grade for each student in the year 2012|
+---|---
+Roll up on fact_table from student_id ->avg_grade|
+Roll up on semester from semester_id -> year|
+dice on semester , with  year=2012|
+drill down on student from university to student_name|
+drill down on fact_table from avg_grade|
+
+To list the average grade for all students in the year 2012|
+---|---
+Roll up on fact_table from student_id ->avg_grade|
+Roll up on semester from semester_id -> year|
+dice on semester,university , with  year=2012, university=loyola|
+drill down on student from university|
 
 ### Exercise 4.5
 
