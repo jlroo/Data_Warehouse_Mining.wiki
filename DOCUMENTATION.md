@@ -455,12 +455,19 @@ An enterprise warehouse collects all of the information about subjects spanning 
 
 **The following attributes are being stored in the data warehouse for each sale (sales amount, unit sold, shipping cost).**
 
-For each Vendor | For each Product
----|---|
-Vendor ID#|Prouct SKU#|
-Vendor Name|Prodcuct Description|
-Vendor Type|Product Category|
-|  |Category Manager|
+For each Vendor | 
+---|---
+Vendor ID#|
+Vendor Name|
+Vendor Type|
+
+
+For each Product|
+---|---
+Product SKU#|
+Product Description|
+Product Category|
+Category Manager|
 
 For each Warehouse
 ---|---
