@@ -483,7 +483,7 @@ Zip Code|
 ![img4.3](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/STAR_SCHEMA.png)
 		
 **Determine the keys, and construct new keys as you extract additional entities for the snowflake schema.**
-![img4.32](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/Snowflake_schema_hw.png)
+![img4.32](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/Snowflake_schema.png)
 
 ### Exercise 4.4
 
