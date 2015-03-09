@@ -550,11 +550,28 @@ drill down on student from university|
 
 **a. Given the dimensions shown in the star schema, give an example of a concept hierarchy? This may be a dimension, or even parts of a dimension. (Given:  Spectator status is indeed hierarchical--so don't use that as an example.)**
 
+Dimension date, parts of data, also dimension location and its parts.
+
 **b. Give an example of a dimension that most likely has attributes that are not part of a concept hierarchy.**
+
+The dimension that most likely has attributes that are not part of a concept hierarchy is the game dimension.
 
 **c. Starting with the base cuboid [date, spectator, location, game], what specific OLAP operations should one perform in order to list the total charge paid in the year 2012?**
 
+TOTAL CHARGE PAID IN 2012|
+---|---
+for every dimension roll up to all skip date|
+roll up on date  to year|
+slice on date = "2012"|
+
 **d. Starting with the base cuboid [date, spectator, location, game], what specific OLAP operations should one perform in order to list the total charge paid by adult Chicagoans in the year 2012?**
+TOTAL CHARGE PAID BY ADULT 2012|
+---|---
+roll up on spectator to status|
+roll up on location to city|
+roll up on date to year|
+roll up on game to all|
+dice parameter status = "adult", city =Chicago, year="2012"|
 
 ### Exercise 4.6
 
