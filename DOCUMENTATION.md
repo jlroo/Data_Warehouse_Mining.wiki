@@ -565,13 +565,14 @@ roll up on date  to year|
 slice on date = "2012"|
 
 **d. Starting with the base cuboid [date, spectator, location, game], what specific OLAP operations should one perform in order to list the total charge paid by adult Chicagoans in the year 2012?**
-TOTAL CHARGE PAID BY ADULT 2012|
+
+TOTAL CHARGE PAID BY ADULT 2012 |
 ---|---
-roll up on spectator to status|
-roll up on location to city|
-roll up on date to year|
-roll up on game to all|
-dice parameter status = "adult", city =Chicago, year="2012"|
+roll up on spectator to status |
+roll up on location to city |
+roll up on date to year |
+roll up on game to all |
+dice parameter status = "adult", city =Chicago, year="2012" |
 
 ### Exercise 4.6
 
