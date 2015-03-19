@@ -10,3 +10,4 @@ NAVBAR|
 [HW 4](DOCUMENTATION#chapter-4)|
 [HW 5](DOCUMENTATION#chapter-5)|
 [HW 6](DOCUMENTATION#chapter-6)|
+[HW 7](DOCUMENTATION#chapter-7)|
