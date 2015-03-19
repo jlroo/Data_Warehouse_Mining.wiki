@@ -773,7 +773,7 @@ NO|ANTIMONOTONIC|
 |	| For Case #3:  MIN(S) = 8 NOT < 5, and MIN(S') = 1 < 5|		
 
 YES|MONOTONIC|		
----|--
+---|---
 |	|For Case #1:   MIN < 4. For all supersets of S the element 1 is contained. |	
 		
 **d.**
@@ -794,7 +794,7 @@ YES|MONOTONIC|
 
 |NO |	ANTIMONOTONIC|
 ---|---		
-|	|For Case #1:  MAX(S) = 3 NOT >= 4. and MAX(S') = 5 >=4.	|
+|	|For Case #1:  MAX(S) = 3 NOT >= 4. and MAX(S') = 5 >=4.|
 
 |YES|MONOTONIC|
 ---|---		
