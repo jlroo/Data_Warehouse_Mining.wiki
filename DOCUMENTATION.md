@@ -718,12 +718,7 @@ It will help, if you complete the following statistics first:
 	P(Hamburgers|HotDogs):
 	P(HotDogs|Hamburgers):
 
-When your book shows your formulae for P(A|B) and so forth:
 Event A will be "Hamburgers" and Event B will be "Hot Dogs".
-
-Once your contingency table is complete, and you have also computing the above conditional probabilities:
-It is probably easier to use the formulae that express the measurement in terms of conditional probabilites.
-These are bolded and blue below:
 
 all_conf =  sup(Hamburgers U Hot Dogs)/Max(sup(Hamburgers), sup(Hot Dogs))			
 all_conf = min[P(A|B,P(B|A)			
@@ -742,6 +737,68 @@ EXERCISES|
 | [6](#exercise-76)|
 
 ### Exercise 7.6
+
+
+
+**a.**
+
+	**v є S**
+				
+	NO | ANTIMONOTONIC |		
+	---|---
+	|	| For Case #2, v NOT IN S.  IF (V+4) = S THEN v IN S'.  Therefore is not ANTIMONOTONIC.|
+		
+	YES | MONOTONIC	|
+	---|---	
+	|	| For Case #1, v IN S. S' SUPERSET OF S, THEN S' CONTAINS ALL ELEMENTS IN S, therefore v in S'.|
+				
+**b.**
+
+	**S | V**
+				
+	YES|ANTIMONOTONIC|
+	---|---
+	|	|For Case #5:  S NOT SUBSET OF V, 4 IS NOT IN V. a SUPERSET of S MUST HAVE 4, and NOT A SUBSET of V.|
+			
+	NO	|MONOTONIC|
+	---|---		
+	|	|For Case #6:  S SUBSET V. S' NOT SUBSET V.|		
+				
+**c.**	
+
+**MIN(S) <= V**			
+	
+	NO|ANTIMONOTONIC|
+	---|---
+	|	| For Case #3:  MIN(S) = 8 NOT < 5, and MIN(S') = 1 < 5|		
+	
+	YES|MONOTONIC|		
+	---|--
+	|	|For Case #1:   MIN < 4. For all supersets of S the element 1 is contained. |	
+				
+**d.**
+
+**MAX(S) <= V**
+			
+	|YES|ANTIMONOTONIC|
+	---|---		
+	|	|For Case 2 OR Case 3:  MAX(S) = 10 NOT < 5, Therefore S' MUST CONTAIN 10 .|
+		
+	|NO|MONOTONIC|
+	---|---		
+	|	|For Case #1:  MAX(S) = 4 <= 4. and MAX(S') = 5 > 4.|		
+				
+**e.**	
+
+**MAX(S) >= V**		
+	
+	|NO |	ANTIMONOTONIC|
+	---|---		
+	|	|For Case #1:  MAX(S) = 3 NOT >= 4. and MAX(S') = 5 >=4.	|
+	
+	|YES|MONOTONIC|
+	---|---		
+	|	|For Cases 1, 2, 3:  MAX(S) FOR EVERY CASE >= 4.FOR AL SUPERSETS must contain S >= 4. MAX must be larger >= 4.|
 
 ## Chapter 8:	
 EXERCISES|
