@@ -734,7 +734,7 @@ cosine = SQRT[P(A|B) * P(B|A)]
 ## Chapter 7:
 EXERCISES|
 ----|----
-| [6](#exercise-76)|
+| [7.6](#exercise-76)|
 
 ### Exercise 7.6
 
@@ -742,63 +742,63 @@ EXERCISES|
 
 **a.**
 
-	**v є S**
-				
-	NO | ANTIMONOTONIC |		
-	---|---
-	|	| For Case #2, v NOT IN S.  IF (V+4) = S THEN v IN S'.  Therefore is not ANTIMONOTONIC.|
+**v є S**
 		
-	YES | MONOTONIC	|
-	---|---	
-	|	| For Case #1, v IN S. S' SUPERSET OF S, THEN S' CONTAINS ALL ELEMENTS IN S, therefore v in S'.|
-				
+NO | ANTIMONOTONIC |		
+---|---
+|	| For Case #2, v NOT IN S.  IF (V+4) = S THEN v IN S'.  Therefore is not ANTIMONOTONIC.|
+
+YES | MONOTONIC	|
+---|---	
+|	| For Case #1, v IN S. S' SUPERSET OF S, THEN S' CONTAINS ALL ELEMENTS IN S, therefore v in S'.|
+		
 **b.**
 
-	**S | V**
-				
-	YES|ANTIMONOTONIC|
-	---|---
-	|	|For Case #5:  S NOT SUBSET OF V, 4 IS NOT IN V. a SUPERSET of S MUST HAVE 4, and NOT A SUBSET of V.|
-			
-	NO	|MONOTONIC|
-	---|---		
-	|	|For Case #6:  S SUBSET V. S' NOT SUBSET V.|		
-				
+**S | V**
+		
+YES|ANTIMONOTONIC|
+---|---
+|	|For Case #5:  S NOT SUBSET OF V, 4 IS NOT IN V. a SUPERSET of S MUST HAVE 4, and NOT A SUBSET of V.|
+	
+NO	|MONOTONIC|
+---|---		
+|	|For Case #6:  S SUBSET V. S' NOT SUBSET V.|		
+		
 **c.**	
 
 **MIN(S) <= V**			
-	
-	NO|ANTIMONOTONIC|
-	---|---
-	|	| For Case #3:  MIN(S) = 8 NOT < 5, and MIN(S') = 1 < 5|		
-	
-	YES|MONOTONIC|		
-	---|--
-	|	|For Case #1:   MIN < 4. For all supersets of S the element 1 is contained. |	
-				
+
+NO|ANTIMONOTONIC|
+---|---
+|	| For Case #3:  MIN(S) = 8 NOT < 5, and MIN(S') = 1 < 5|		
+
+YES|MONOTONIC|		
+---|--
+|	|For Case #1:   MIN < 4. For all supersets of S the element 1 is contained. |	
+		
 **d.**
 
 **MAX(S) <= V**
-			
-	|YES|ANTIMONOTONIC|
-	---|---		
-	|	|For Case 2 OR Case 3:  MAX(S) = 10 NOT < 5, Therefore S' MUST CONTAIN 10 .|
+	
+|YES|ANTIMONOTONIC|
+---|---		
+|	|For Case 2 OR Case 3:  MAX(S) = 10 NOT < 5, Therefore S' MUST CONTAIN 10 .|
+
+|NO|MONOTONIC|
+---|---		
+|	|For Case #1:  MAX(S) = 4 <= 4. and MAX(S') = 5 > 4.|		
 		
-	|NO|MONOTONIC|
-	---|---		
-	|	|For Case #1:  MAX(S) = 4 <= 4. and MAX(S') = 5 > 4.|		
-				
 **e.**	
 
 **MAX(S) >= V**		
-	
-	|NO |	ANTIMONOTONIC|
-	---|---		
-	|	|For Case #1:  MAX(S) = 3 NOT >= 4. and MAX(S') = 5 >=4.	|
-	
-	|YES|MONOTONIC|
-	---|---		
-	|	|For Cases 1, 2, 3:  MAX(S) FOR EVERY CASE >= 4.FOR AL SUPERSETS must contain S >= 4. MAX must be larger >= 4.|
+
+|NO |	ANTIMONOTONIC|
+---|---		
+|	|For Case #1:  MAX(S) = 3 NOT >= 4. and MAX(S') = 5 >=4.	|
+
+|YES|MONOTONIC|
+---|---		
+|	|For Cases 1, 2, 3:  MAX(S) FOR EVERY CASE >= 4.FOR AL SUPERSETS must contain S >= 4. MAX must be larger >= 4.|
 
 ## Chapter 8:	
 EXERCISES|
