@@ -603,48 +603,31 @@ Assume that there are no concept hierarchies associated with the dimensions. For
 ## Chapter 5:	
 EXERCISES|
 ----|----
-| [1](#exercise-51), [2](#exercise-52), [4](#exercise-54), [6](#exercise-44) |
-
-### Exercise 5.1
-
-**Consider a base cuboid of 4 dimensions with 3 base cells:**
-
-base cell c1 | base cell c2 | base cell c3 |
----|---|---|
-(a1, a2, a3, d4) | (a1, b2, b3, d4) | (c1, b2, a3, d4)|
-
-**a.  How many non-empty cuboids will a full data cube contain?**
-**b.  How many non-empty aggregate (i.e. nonbase) cells will a full cube contain?**
-**c.  How many nonempty aggregate cells will an iceberg cube contain?**
-
-**NOTES:**
- 
-**1.  Notice that there is one overlapped element across all 3 cells.**
-
-**2.  Notice that there is one additional overlapped elements between cell 1 and cell 3.**
-
-**3.  Notice that there is 1 additional (single overlapped) element between cell 2 and cell 3.**
-
-**4.  Notcie that there is 1 additional (single overlapped) element between cell 1 and cell 2.**
-
-**A good way to proceed might be:**
-
-**1.  How many double overlapped cells are there?**
-
-**2.  How many single overlapped should be subtracted for overlaps between cell2 and cell3?**
-
-**3.  Now consider Cell1 and Cell2.  If you were considering them separately, just those two cells, how many overlapped cells would there be (they have 3 elements in common)?**
-
-**So how many would you subtract? But wait!!!  You already subtracted some of those, because they are double overlapps. So how many do you have left to subtract?**
-
-**4.  Now consider Cell1 and Cell 3…**
-
-**Even if you generate all of the cells, and highlight them to show the overlaps, answer the 
-questions in the steps above, so that I know that you understand why.**
+| [1](#exercise-52), [2](#exercise-54), [3](#exercise-44) |
 
 ### Exercise 5.2
 
 **There are several typical cube computation methods, such as MultiWay [ZDN97], BUC[BR99], and Star-Cubing [XHLW03]. Briefly describe these three methods (i.e., use one or two lines to outline the key points), and compare their feasibility and performance under the following conditions:**
+
+Its work to note that in this book data cubes as are viewed as a lattice of cuboids, where a drill-down moves from the all cuboid (apex), downward in the lattice.
+
+**Multiway:** Its a bottom-up approach with simultaneous array aggregation, sharing precomputed results, and minimizing memory requirement.
+
+**BUC:** It is a top-down approach that recursive partition and conquer, shared sorting.
+
+**Star-Cubing:** Bundles top-down and bottom-up integration using star-tree, enabling simultaneous computation while allows Apriori pruning.
+
+**(a) Computing a dense full cube of low dimensionality (e.g., less than eight dimensions).**
+
+When Computing dense full cube of less than 8 dimensions (low dimensionality). MultiWay and Star-Cubing work are better than BUC.
+
+**(b) Computing an iceberg cube of around 10 dimensions with a highly skewed data distribution.**
+
+When computing an iceberg cube of around 10 dimensions with a highly skewed data distribution, MultiWay works fine for iceberg cubes and Star-Cubing works better than BUC for highly skewed data sets.
+
+**(c) Computing a sparse iceberg cube of high dimensionality (e.g., over 100 dimensions).**
+
+when computing a sparse iceberg cube of high dimensionality with over 100 dimensions. MultiWay works for iceberg cubes. But neither BUC nor Star-Cubing work efficiently for high dimensional data. For these cases the closed-cube and shell-fragment approaches may work better.
 
 ### Exercise 5.4
 
@@ -654,8 +637,30 @@ questions in the steps above, so that I know that you understand why.**
 
 **Suppose that each dimension is evenly partitioned into 5 equal-size portions for chunking.**
 
-**a.Assuming each dimension has only one level, draw the complete lattice of the cube.**
+**(a)Assuming each dimension has only one level, draw the complete lattice of the cube.**
 
+![img5.4](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/lattice.jpg)
+
+**(b) If each cube cell stores one measure with four bytes, what is the total size of the computed cube if the cube is dense?**
+
+|Total Size|
+---|---
+|all: 1|
+|A: 1,000,000; B: 100; C: 1, 000; subtotal: 1,001,100|
+|AB: 100,000,000; BC: 100,000; AC: 1,000,000,000; subtotal: 1,100,100,000|
+|ABC:100,000,000,000|
+|Total: 101,101,101,101 cells £ 4 bytes = 404,404,404,404 bytes|
+
+**(c) State the order for computing the chunks in the cube that requires the least amount of space, and compute the total amount of main memory space required for computing the 2-D planes.**
+
+|Least Amount of Space|
+---|--
+|B-C-A|
+|![img5.42](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/lattice.jpg)|
+|Total Amount Memory for computing 2-D plane|
+|Total space= (100 × 1,000)+ (1,000,000 × 10)+ (100 × 100,000)= 20,100,000 cells = 80,400,000 bytes.|
+
+**Total space**= [The whole BC plane] + [One column of the AB plane] + [One chunk of the AC plane]
 
 ### Exercise 5.6
 
