@@ -610,7 +610,7 @@ EXERCISES|
 **Consider a base cuboid of 4 dimensions with 3 base cells:**
 
 |Base cuboid of 4 dimensions|
----|---
+---|---|---|
 |base cell c1|base cell c2|Base cell c3|
 
 ![img5.1](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/table51.png)
