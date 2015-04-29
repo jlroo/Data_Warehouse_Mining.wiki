@@ -603,7 +603,49 @@ Assume that there are no concept hierarchies associated with the dimensions. For
 ## Chapter 5:	
 EXERCISES|
 ----|----
-| [1](#exercise-52), [2](#exercise-54), [3](#exercise-44) |
+|[1](#exercise-51) [2](#exercise-52), [3](#exercise-54), [4](#exercise-55) |
+
+### Exercise 5.1
+
+**Consider a base cuboid of 4 dimensions with 3 base cells:**
+		
+**|base cell c1|base cell c2|Base cell c3|**
+
+![img5.1](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/table51.png)
+
+---|---
+|(a1, a2, a3, d4)|(a1, b2, b3, d4)|(c1, b2, a3, d4)|
+		
+**a.  How many non-empty cuboids will a full data cube contain?**
+
+**b.  How many non-empty aggregate (i.e. nonbase) cells will a full cube contain?**
+
+**c.  How many nonempty aggregate cells will an iceberg cube contain?**
+		
+**NOTES:**	
+
+**1.  Notice that there is one overlapped element across all 3 cells.**
+
+**2.  Notice that there is one additional overlapped elements between cell 1 and cell 3.**	
+
+**3.  Notice that there is 1 additional (single overlapped) element between cell 2 and cell 3.**	
+
+**4.  Notcie that there is 1 additional (single overlapped) element between cell 1 and cell 2.**
+		
+**A good way to proceed might be:**
+
+**1.  How many double overlapped cells are there?**
+
+**2.  How many single overlapped should be subtracted for overlaps between cell2 and cell3?**
+
+**3.  Now consider Cell1 and Cell2.  If you were considering them separately, just those two cells,how many overlapped cells would there be (they have 3 elements in common)?So how many would you subtract? But wait!!! You already subtracted some of those, because they are double overlapps.So how many do you have left to subtract?*
+
+**4.  Now consider Cell1 and Cell 3**
+		
+		
+Even if you generate all of the cells, and highlight them to show the overlaps, answer the 		
+questions in the steps above, so that I know that you understand why.		
+
 
 ### Exercise 5.2
 
@@ -641,26 +683,33 @@ when computing a sparse iceberg cube of high dimensionality with over 100 dimens
 
 ![img5.4](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/lattice.jpg)
 
-**(b) If each cube cell stores one measure with four bytes, what is the total size of the computed cube if the cube is dense?**
+**(b) If each cube cell stores one measure with 1 byte,  what is the size of each portion in A, B and C?**
 
-|Total Size|
+|Size of each Portion|
 ---|---
-|all: 1|
-|A: 1,000,000; B: 100; C: 1, 000; subtotal: 1,001,100|
-|AB: 100,000,000; BC: 100,000; AC: 1,000,000,000; subtotal: 1,100,100,000|
-|ABC:100,000,000,000|
-|Total: 101,101,101,101 cells £ 4 bytes = 404,404,404,404 bytes|
+| 100 |
+|1000|
+|10|
 
-**(c) State the order for computing the chunks in the cube that requires the least amount of space, and compute the total amount of main memory space required for computing the 2-D planes.**
+**What is the total size of the computed cube if the cube is dense?**
 
-|Least Amount of Space|
----|--
-|B-C-A|
-|![img5.42](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/lattice.jpg)|
-|Total Amount Memory for computing 2-D plane|
-|Total space= (100 × 1,000)+ (1,000,000 × 10)+ (100 × 100,000)= 20,100,000 cells = 80,400,000 bytes.|
+|Total size of the computed|
+---|---
+|apex:|all: 1 |	subtotal:	1|
+|1-D:|A:  500  B: 5000  C: 50|	subtotal:	5550|
+|2-D:|AB: 2,500,000      BC: 250,000      AC: 25,000 |subtotal:	2,775,000|
+|3-D:|	ABC:  125,000,000 |	subtotal:	125,000,000|
+| | |TOTAL:|	127,780,551|
 
-**Total space**= [The whole BC plane] + [One column of the AB plane] + [One chunk of the AC plane]
+**(d) State the order for computing the chunks in the cube that requires the least amount of space, and compute the total amount of main memory space required for computing the 2-D planes. The order of computation that requires the least amount of space is C-A-B.**
+
+|Order for computing the Chunks|Dimensions|||Amount of memory space|
+---|---
+|1:| The whole AC plane | (the two smallest dimensions).|50 * 500 |25,000|
+|2:|One column of BC | (smallest & largest )|10 * 5000 |50,000|
+|3:|One chunk o AB| (middle & largest)|	100 * 1000 |100,000|
+| | | | |TOTAL:	175,000|
+
 
 ### Exercise 5.6
 
@@ -671,6 +720,19 @@ when computing a sparse iceberg cube of high dimensionality with over 100 dimens
 **Compute the # of non-empty aggregate cells.**
 
 **List the overlapped cells.**
+
+For each base cell there are 2^50 - 1 aggregate cells. Then subtract 1 for the base, therefore the 2 base cells generate 2 * (2^50 - 1) = 2^51 - 2 aggregate cells.				
+				
+|Non-Empty Aggregate Cells|
+---|---
+|(a1, a2, a3, *, *,...*)|
+|(a1, a2, *, *, *,.....*)|			
+|(a1, *, a3, *, *,.....*)|				
+|(a1, *, *, ...........*)|				
+|(*, a2, *, *, ........*)|				
+|(*, a2, a3, *, .......*)|				
+|(*, *, a3, *, ........*)|				
+|(*, *, ...............*)|				
 
 ## Chapter 6:	
 EXERCISES|
