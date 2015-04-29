@@ -657,7 +657,7 @@ EXERCISES|
 ---|---|---|
 |base cell c1|base cell c2|Base cell c3|
 
-![img5.1](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/table51.png)
+![img5.1](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/hw51.png)
 
 | Base cuboid of 4 dimensions| | |
 ---|---|---|
@@ -722,6 +722,8 @@ when computing a sparse iceberg cube of high dimensionality with over 100 dimens
 **Suppose that each dimension is evenly partitioned into 5 equal-size portions for chunking.**
 
 **(a)Assuming each dimension has only one level, draw the complete lattice of the cube.**
+
+**LATTICE HERE**
 
 ![img5.4](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/lattice.jpg)
 
@@ -803,13 +805,13 @@ T300|{M, E,N,D,S}|
 T400|{S,A,D,L,Y}|			
 T500|{S,A,N,D,M}|
 
-![img6.61](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/table661.jpg)
+![img6.61](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/table661.png)
 
 **Combinations of the current frequent itemsets, all elements are considered but the last must be identical.**
 
-![img6.62](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/table662.jpg)
+![img6.62](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/table662.png)
 
-![img6.63](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/table663.jpg)
+![img6.63](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/table663.png)
 
 **Before moving on to evaluate the itemsets to check if (support >=3), we have to use the apriori property.
 "All subsets of a freq itemset must be frequent."**
@@ -820,7 +822,7 @@ T500|{S,A,N,D,M}|
 |DNM:  subset DM is not frequent, so don't include.|				
 |SDM:  subset DM is not frequent, so don't include.|				
 
-![img6.66](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/table664.jpg)
+![img6.64](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/table664.png)
 
 **FP-Growth**
 
@@ -851,9 +853,9 @@ The frequency is determine by K, E, M, O, Y, is descending order.
 |L: 1|
 |Y: 1|
 
-![img6.67](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/tree1.jpg)
+![img6.67](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/tree1.png)
 
-![img6.68](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/tree2.jpg)
+![img6.68](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/tree2.png)
 
 ### Exercise 6.14c
 Use the data below:
