@@ -609,14 +609,14 @@ EXERCISES|
 
 **Consider a base cuboid of 4 dimensions with 3 base cells:**
 
-|Base cuboid of 4 dimensions|
+|Base cuboid of 4 dimensions| | |
 ---|---|---|
 |base cell c1|base cell c2|Base cell c3|
 
 ![img5.1](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/table51.png)
 
-| Base cuboid of 4 dimensions|
----|---
+| Base cuboid of 4 dimensions| | |
+---|---|---|
 |(a1, a2, a3, d4)|(a1, b2, b3, d4)|(c1, b2, a3, d4)|
 		
 **a.  How many non-empty cuboids will a full data cube contain?**
@@ -694,16 +694,16 @@ when computing a sparse iceberg cube of high dimensionality with over 100 dimens
 |Total size of the computed| | |
 ---|---
 |apex:|all: 1 |	subtotal:	1|
-|1-D:|A:  500  B: 5000  C: 50|	subtotal:	5550|
-|2-D:|AB: 2,500,000      BC: 250,000      AC: 25,000 |subtotal:	2,775,000|
-|3-D:|	ABC:  125,000,000 |	subtotal:	125,000,000|
+|1-D|A:  500  B: 5000  C: 50|	subtotal:	5550|
+|2-D|AB: 2,500,000      BC: 250,000      AC: 25,000 |subtotal:	2,775,000|
+|3-D|ABC:  125,000,000 |	subtotal:	125,000,000|
 | | |TOTAL:|	127,780,551|
 
 **(d) State the order for computing the chunks in the cube that requires the least amount of space, and compute the total amount of main memory space required for computing the 2-D planes. The order of computation that requires the least amount of space is C-A-B.**
 
 |Order for computing the Chunks|Dimensions| | |Amount of memory space|
----|---
-|1:| The whole AC plane | (the two smallest dimensions).|50 * 500 |25,000|
+---|---|---|---|---|
+|1:| The whole AC plane | (the two smallest dimensions)|50 * 500 |25,000|
 |2:|One column of BC | (smallest & largest )|10 * 5000 |50,000|
 |3:|One chunk o AB| (middle & largest)|	100 * 1000 |100,000|
 |  |  |  |  |TOTAL:	175,000|
