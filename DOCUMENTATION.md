@@ -723,8 +723,6 @@ when computing a sparse iceberg cube of high dimensionality with over 100 dimens
 
 **(a)Assuming each dimension has only one level, draw the complete lattice of the cube.**
 
-**LATTICE HERE**
-
 ![img5.4](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/lattice.png)
 
 **(b) If each cube cell stores one measure with 1 byte,  what is the size of each portion in A, B and C?**
@@ -738,12 +736,12 @@ when computing a sparse iceberg cube of high dimensionality with over 100 dimens
 **What is the total size of the computed cube if the cube is dense?**
 
 |Total size of the computed| | |
----|---
+---|---|---|
 |apex:|all: 1 |	subtotal:	1|
 |1-D|A:  500  B: 5000  C: 50|	subtotal:	5550|
 |2-D|AB: 2,500,000      BC: 250,000      AC: 25,000 |subtotal:	2,775,000|
 |3-D|ABC:  125,000,000 |	subtotal:	125,000,000|
-| | |TOTAL:|	127,780,551|
+| | |TOTAL:	127,780,551|
 
 **(d) State the order for computing the chunks in the cube that requires the least amount of space, and compute the total amount of main memory space required for computing the 2-D planes. The order of computation that requires the least amount of space is C-A-B.**
 
