@@ -469,7 +469,7 @@ Product Description|
 Product Category|
 Category Manager|
 
-For each Warehouse
+|For each Warehouse|
 ---|---
 Warehouse Key|
 Warehouse Name|	
@@ -574,7 +574,7 @@ roll up on date to year |
 roll up on game to all |
 dice parameter status = "adult", city =Chicago, year="2012" |
 
-### Exercise 4.6
+### Exercise 4.16
 
 **A data warehouse can be modeled by either a star schema or a snowflake schema. Briefly describe the similarities and the differences of the two models, and then analyze their advantages and disadvantages with regard to one another. Give your opinion of which might be more empirically useful and state the reasons behind your answer.**
 
@@ -584,9 +584,22 @@ dice parameter status = "adult", city =Chicago, year="2012" |
 Assume that there are no concept hierarchies associated with the dimensions. For our example, n=3 and p=4**							
 									
 **a. What is the maximum number of cells possible in the base cuboid? (To visualize, the cuboid is pictured in Figure 4.3.)**	
-						
+
+|Max No. of Cells|
+---|--
+|p^n = 4^3 = 64|
+				
 **b. What is the minimum number of cells possible in the base cuboid? Give an example, listing those cells that constitute an example of a minimum number. For instance, cells (1,1,1) (1,1,2), (1,1,3) and (1,1,4)   (This is an incorrect example.) Then, give the values of those cells.  For instance, (Q1, home entertainment, Vancouver) (from Fig. 4.3).**
-								
+
+The minimum number of cells possible in the base cuboid is p=4.
+
+|Example|
+---|---
+cell (1,1,1)|cell (Q1, home entertainment, Vancouver)|
+cell (2,2,2)|cell (Q2, computer, Toronto)|
+cell (3,3,3)|cell (Q3, phone, NY)|	
+cell (4,4,4)|cell (Q4, security, Chicago)|
+						
 **c. What is the maximum number of cells possible (including both base cells and aggregate cells) in the data cube, C?** 
 
 **Again, using the example of Figure 4.3, what is the maximum number of cells?**
@@ -599,6 +612,15 @@ Assume that there are no concept hierarchies associated with the dimensions. For
 
 **d. What is the minimum number of cells possible in the data cube, C?**
 
+| | TABLE | |
+---|---|---|
+|	Cells in the base cuboid | (p+1)^n = (4+1)^3 = 5^3 = 125   ,    SUM	|	125	|
+|					| 4^3 = 64  For only on base cuboid(3 dimensions)|	64	|
+| Cells in the 2-D cuboids	|	4^2 * 3 =  48				|	48	|
+|					|	Three cuboids:   [time, item], [time, location], [item, location],(2-Dimentions). Number of max cells: 4^2 max cells.	| 	|
+|	Cells in the 1-D cuboids			|	4^1 * 3 = 12  Three cuboids:  [time], [location], [item]With 1-Dimention. Number of max cells: 4^1 max cells.					|12	|
+|	Cells in the Apex	|						|	1	|
+|	Minimum number of cells possible in the data cube C	|				|	29	|
 
 ## Chapter 5:	
 EXERCISES|
