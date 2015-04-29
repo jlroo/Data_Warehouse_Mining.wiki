@@ -610,8 +610,6 @@ cell (4,4,4)|cell (Q4, security, Chicago)|
 
 **How many cells in the 1-D cuboids? How many cells in the Apex?**
 
-**d. What is the minimum number of cells possible in the data cube, C?**
-
 | | TABLE | |
 ---|---|---|
 |	Cells in the base cuboid | (p+1)^n = (4+1)^3 = 5^3 = 125   ,    SUM	|	125	|
@@ -621,6 +619,20 @@ cell (4,4,4)|cell (Q4, security, Chicago)|
 |	Cells in the 1-D cuboids			|	4^1 * 3 = 12  Three cuboids:  [time], [location], [item]With 1-Dimention. Number of max cells: 4^1 max cells.					|12	|
 |	Cells in the Apex	|						|	1	|
 |	Minimum number of cells possible in the data cube C	|				|	29	|
+
+**d. What is the minimum number of cells possible in the data cube, C?**
+
+Minimum number of cells possible in the data cube with n dimensions and p values is: (2^n - 1) * p +1
+For this case we have that:
+
+|n=3, p=4| | |
+---|---|---|
+Apex| |	1 cell |
+1-D |	3 cuboids * 4 cells |12 cells 
+2-D |	3 cuboids * 4 cells | 12 cells
+base |	1 cuboidc * 4 cells | 4 cells
+| | Total:	29 cells|
+
 
 ## Chapter 5:	
 EXERCISES|
@@ -761,62 +773,159 @@ EXERCISES|
 
 ### Exercise 6.6
 
-Problem 6.6  Find frequent itemsets, using both apriori and FP-tree					
-For apriori:  show each C_k an L_k, as demonstrated in class					
-For FP:  show each tree iteration						
-					
-T100	{S,T,A,N,D}				min_sup = 60%
-T200	{M,A,N,E,S}				60% of 5 transactions = 3
-T300	{M, E,N,D,S}				
-T400	{S,A,D,L,Y}				
-T500	{S,A,N,D,M}				
-					
-Create the strong association rules that can be inferred from L_2.					
-Create the strong assocation rules for set SOR.					
-To create association rules where min_sup = 60% and min_conf = 80%:					
-					
-For each set, L,  generate all non-empty sets.  For each non-empty subset, s:					
-					
-•	support_count is simply how often it appears in the list.				
-•	support is support_count over total # of transactions.				
-•	confidence = support_count(L) / support_count (s)				
-	BTW, this is P(Y and K)/ P(K).  It's conditional probability...				
-	More precisely, it's also P(Y U K)/P(K)				
+**Find frequent itemsets, using both apriori and FP-tree For apriori:  show each C_k an L_k, as demonstrated in class For FP:  show each tree iteration**
+
+**Create the strong association rules that can be inferred from L_2.Create the strong assocation rules for set SOR. To create association rules where min_sup = 60% and min_conf = 80%**
+
+|For each set, L,  generate all non-empty sets.  For each non-empty subset, s:|
+---|---
+|support_count is simply how often it appears in the list.|
+|support is support_count over total # of transactions|		
+|confidence = support_count(L) / support_count (s)|			
+|BTW, this is P(Y and K)/ P(K).  It's conditional probability|
+|More precisely, it's also P(Y U K)/P(K)|
+
+|min_sup = 60%|60% of 5 transactions = 3|
+---|---
+T100| {S,T,A,N,D}|				
+T200|{M,A,N,E,S}|			
+T300|{M, E,N,D,S}|				
+T400|{S,A,D,L,Y}|			
+T500|{S,A,N,D,M}|
+
+![img6.61](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/table661.jpg)
+
+**Combinations of the current frequent itemsets, all elements are considered but the last must be identical.**
+
+![img6.62](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/table662.jpg)
+![img6.63](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/table663.jpg)
+
+**Before moving on to evaluate the itemsets to check if (support >=3), we have to use the apriori property.
+"All subsets of a freq itemset must be frequent."**
+
+|Apriori Property|
+---|---
+|SAM:  subset AM is not frequent, so don't include.|
+|DNM:  subset DM is not frequent, so don't include.|				
+|SDM:  subset DM is not frequent, so don't include.|				
+
+![img6.66](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/table666.jpg)
+
+**FP-Growth**
+
+|min_sup = 60%|60% of 5 transactions = 3|
+---|---
+T100| {S,T,A,N,D}|				
+T200|{M,A,N,E,S}|			
+T300|{M, E,N,D,S}|				
+T400|{S,A,D,L,Y}|			
+T500|{S,A,N,D,M}|
+
+|Strong Association Rules|
+---|--
+|{K,O}==> E|
+|{E,O}==K|
+
+The frequency is determine by K, E, M, O, Y, is descending order.
+
+|Frequency|
+---|---
+|S: 5|
+|T: 1|
+|A: 4|
+|N: 4|
+|D: 4|
+|M: 3|
+|E: 2|
+|L: 1|
+|Y: 1|
+
+![img6.67](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/tree1.jpg)
+![img6.68](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/tree2.jpg)
 
 ### Exercise 6.14c
+Use the data below:
 
-Compute the Chi-Square statistic.  
+| |hot dogs|~hot dogs|
+---|---|---
+|Hamburgers|1500|1000|
+|~Hamburgers|2000|500|
 
-1.  Add a totals row and column to your contingency table.
-2.  Create a new contingency table with the expected frequencies.
-3.  What is the chi-square critical value?
-3.  Compute the chi-square statistic.
-4.  What is your conclusion regarding indepenence?
+|Compute the Chi-Square statistic.|
+---|---
+|1.  Add a totals row and column to your contingency table.|
+|2.  Create a new contingency table with the expected frequencies.|
+|3.  What is the chi-square critical value?|
+|3.  Compute the chi-square statistic.|
+|4.  What is your conclusion regarding independence?|
 
-Compare several pattern evaluation measures.  Refer to Table 6.9 on page 269.  
+**Compare several pattern evaluation measures.  Refer to Table 6.9 on page 269.**
 
-1.  Using the data from this problem  complete one row of a table similar to the one on p. 269.
-2.  Interpret your results.
+**1.  Using the data from this problem  complete one row of a table similar to the one on p. 269.**
 
-It will help, if you complete the following statistics first:
+**2.  Interpret your results.**
 
-	P(Hamburgers):
-	P(Hot Dogs):
-	P(Hamburgers|HotDogs):
-	P(HotDogs|Hamburgers):
+|It will help, if you complete the following statistics first:|
+---|--
+|P(Hamburgers):|
+|P(Hot Dogs):|
+|P(Hamburgers|HotDogs):|
+|P(HotDogs|Hamburgers):|
 
-Event A will be "Hamburgers" and Event B will be "Hot Dogs".
+**Event A will be "Hamburgers" and Event B will be "Hot Dogs"**
 
-all_conf =  sup(Hamburgers U Hot Dogs)/Max(sup(Hamburgers), sup(Hot Dogs))			
-all_conf = min[P(A|B,P(B|A)			
-lift = P(Hamburgers U Hot Dogs)/P(hot dog) P(hamburgers)			
-lift = P(B|A)/P(B)			
-max_confidence = 	max( sup(ab)/sup(a), sup(ab)/sup(b) )		
-max_confidence = 	MAX[PA|B),P(B|A)]		
-Kulczynski = sup(ab)/2 *  (1/sup(a) + 1/sup(b) )			
-Kulczynski = 1/2[PA|B)+P(B|A)]			
-cosine = sup(ab)/sqrt(sup(a) * sup(b))			
-cosine = SQRT[P(A|B) * P(B|A)]			
+**Once your contingency table is complete, and you have also computing the above conditional probabilities:It is probably easier to use the formula that express the measurement in terms of conditional probabilites.These are bolded and blue below:**
+
+|Conditional probabilites|
+---|---
+|all_conf =  sup(Hamburgers U Hot Dogs)/Max(sup(Hamburgers), sup(Hot Dogs))|
+|all_conf = min[P(A|B,P(B|A)|
+|lift = P(Hamburgers U Hot Dogs)/P(hot dog) P(hamburgers)|
+|lift = P(B|A)/P(B)|
+|max_confidence = max( sup(ab)/sup(a), sup(ab)/sup(b) )|
+|max_confidence = MAX[PA|B),P(B|A)]|
+|Kulczynski = sup(ab)/2 *  (1/sup(a) + 1/sup(b) )|
+|Kulczynski = 1/2[PA|B)+P(B|A)]|
+|cosine = sup(ab)/sqrt(sup(a) * sup(b))|
+|cosine = SQRT[P(A|B) * P(B|A)]	|
+
+| |hot dogs|~hot dogs| |
+---|---
+|hamburgers|2000|500|2500|	
+|~hamburgers|1000|1500|2500|
+| |3000|2000|5000|
+
+|Probabilities|
+---|---
+|P(Hamburgers)|0.4|
+|P(Hot Dogs)|1.2|
+|P(Hamburgers U Hot Dogs)|0.4|
+
+|Pattern evaluation measures| |
+---|---|
+|Lift = P(Hamburgers U Hot Dogs)/P(hot dog) P(hamburgers)|0.133|
+|All Confidence =  sup(Hamburgers and Hot Dogs)/Max(sup(Hamburgers), sup(HotDogs))|0.666|
+|Max Confidence =max( sup(ab)/sup(a), sup(ab)/sup(b) )|0.8|
+|Kulczynski = sup(ab)/2 *  (1/sup(a) + 1/sup(b) )|0.733	|
+|Cosine = sup(ab)/sqrt(sup(a) * sup(b))|0.730|		
+
+||Expected Frequencies||
+---|---|---
+||hot dogs|~hot dogs|
+|hamburgers|1500|1000|
+|~hamburgers|1500|1000|
+		
+||(Observed - Expected)^2||
+---|---|---
+|hot dogs|~hot dogs|
+|hamburgers|166.666|250|
+|~hamburgers|166.667|250|
+		
+|d.f.|1|Interpretation|
+---|---
+|Chi-Square-stat:|833.3333333|Reject null hypothesis |
+|Chi-square-critical:|	3.841|Variables are NOT independent|
+		
 
 ## Chapter 7:
 EXERCISES|
