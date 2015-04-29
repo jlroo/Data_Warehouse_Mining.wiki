@@ -675,7 +675,7 @@ EXERCISES|
 
 **2.  How many single overlapped should be subtracted for overlaps between cell2 and cell3?**
 
-**3.  Now consider Cell1 and Cell2.  If you were considering them separately, just those two cells,how many overlapped cells would there be (they have 3 elements in common)?So how many would you subtract? But wait!!! You already subtracted some of those, because they are double overlapps.So how many do you have left to subtract?*
+**3.  Now consider Cell1 and Cell2.  If you were considering them separately, just those two cells,how many overlapped cells would there be (they have 3 elements in common)?So how many would you subtract? But wait!!! You already subtracted some of those, because they are double overlapps.So how many do you have left to subtract?**
 
 **4.  Now consider Cell1 and Cell 3**
 		
@@ -798,13 +798,14 @@ T500|{S,A,N,D,M}|
 **Combinations of the current frequent itemsets, all elements are considered but the last must be identical.**
 
 ![img6.62](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/table662.jpg)
+
 ![img6.63](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/table663.jpg)
 
 **Before moving on to evaluate the itemsets to check if (support >=3), we have to use the apriori property.
 "All subsets of a freq itemset must be frequent."**
 
 |Apriori Property|
----|---
+---|---|
 |SAM:  subset AM is not frequent, so don't include.|
 |DNM:  subset DM is not frequent, so don't include.|				
 |SDM:  subset DM is not frequent, so don't include.|				
@@ -814,7 +815,7 @@ T500|{S,A,N,D,M}|
 **FP-Growth**
 
 |min_sup = 60%|60% of 5 transactions = 3|
----|---
+---|---|
 T100| {S,T,A,N,D}|				
 T200|{M,A,N,E,S}|			
 T300|{M, E,N,D,S}|				
@@ -847,7 +848,7 @@ The frequency is determine by K, E, M, O, Y, is descending order.
 Use the data below:
 
 | |hot dogs|~hot dogs|
----|---|---
+---|---|---|
 |Hamburgers|1500|1000|
 |~Hamburgers|2000|500|
 
@@ -866,7 +867,7 @@ Use the data below:
 **2.  Interpret your results.**
 
 |It will help, if you complete the following statistics first:|
----|--
+---|--|
 |P(Hamburgers):|
 |P(Hot Dogs):|
 |P(Hamburgers|HotDogs):|
@@ -879,15 +880,15 @@ Use the data below:
 |Conditional probabilites|
 ---|---
 |all_conf =  sup(Hamburgers U Hot Dogs)/Max(sup(Hamburgers), sup(Hot Dogs))|
-|all_conf = min[P(A|B,P(B|A)|
+|all_conf = min[P(A  B,P(B A)|
 |lift = P(Hamburgers U Hot Dogs)/P(hot dog) P(hamburgers)|
-|lift = P(B|A)/P(B)|
+|lift = P(B  A)/P(B)|
 |max_confidence = max( sup(ab)/sup(a), sup(ab)/sup(b) )|
-|max_confidence = MAX[PA|B),P(B|A)]|
+|max_confidence = MAX[PA B),P(B A)]|
 |Kulczynski = sup(ab)/2 *  (1/sup(a) + 1/sup(b) )|
-|Kulczynski = 1/2[PA|B)+P(B|A)]|
+|Kulczynski = 1/2[PA B)+P(B A)]|
 |cosine = sup(ab)/sqrt(sup(a) * sup(b))|
-|cosine = SQRT[P(A|B) * P(B|A)]	|
+|cosine = SQRT[P(A B) * P(B A)]	|
 
 | |hot dogs|~hot dogs| |
 ---|---
@@ -909,20 +910,20 @@ Use the data below:
 |Kulczynski = sup(ab)/2 *  (1/sup(a) + 1/sup(b) )|0.733	|
 |Cosine = sup(ab)/sqrt(sup(a) * sup(b))|0.730|		
 
-||Expected Frequencies||
----|---|---
-||hot dogs|~hot dogs|
+| |Expected Frequencies| |
+---|---|---|
+| |hot dogs|~hot dogs|
 |hamburgers|1500|1000|
 |~hamburgers|1500|1000|
 		
-||(Observed - Expected)^2||
----|---|---
-|hot dogs|~hot dogs|
+| |(Observed - Expected)^2| |
+---|---|---|
+|hot dogs|~hot dogs| |
 |hamburgers|166.666|250|
 |~hamburgers|166.667|250|
 		
-|d.f.|1|Interpretation|
----|---
+|d.f. | 1 |Interpretation|
+---|---|---|
 |Chi-Square-stat:|833.3333333|Reject null hypothesis |
 |Chi-square-critical:|	3.841|Variables are NOT independent|
 		
