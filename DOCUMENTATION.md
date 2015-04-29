@@ -608,11 +608,14 @@ EXERCISES|
 ### Exercise 5.1
 
 **Consider a base cuboid of 4 dimensions with 3 base cells:**
-		
-**|base cell c1|base cell c2|Base cell c3|**
+
+|Base cuboid of 4 dimensions|
+---|---
+|base cell c1|base cell c2|Base cell c3|
 
 ![img5.1](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/table51.png)
 
+| Base cuboid of 4 dimensions|
 ---|---
 |(a1, a2, a3, d4)|(a1, b2, b3, d4)|(c1, b2, a3, d4)|
 		
@@ -642,11 +645,6 @@ EXERCISES|
 
 **4.  Now consider Cell1 and Cell 3**
 		
-		
-Even if you generate all of the cells, and highlight them to show the overlaps, answer the 		
-questions in the steps above, so that I know that you understand why.		
-
-
 ### Exercise 5.2
 
 **There are several typical cube computation methods, such as MultiWay [ZDN97], BUC[BR99], and Star-Cubing [XHLW03]. Briefly describe these three methods (i.e., use one or two lines to outline the key points), and compare their feasibility and performance under the following conditions:**
@@ -693,7 +691,7 @@ when computing a sparse iceberg cube of high dimensionality with over 100 dimens
 
 **What is the total size of the computed cube if the cube is dense?**
 
-|Total size of the computed|
+|Total size of the computed| | |
 ---|---
 |apex:|all: 1 |	subtotal:	1|
 |1-D:|A:  500  B: 5000  C: 50|	subtotal:	5550|
@@ -703,12 +701,12 @@ when computing a sparse iceberg cube of high dimensionality with over 100 dimens
 
 **(d) State the order for computing the chunks in the cube that requires the least amount of space, and compute the total amount of main memory space required for computing the 2-D planes. The order of computation that requires the least amount of space is C-A-B.**
 
-|Order for computing the Chunks|Dimensions|||Amount of memory space|
+|Order for computing the Chunks|Dimensions| | |Amount of memory space|
 ---|---
 |1:| The whole AC plane | (the two smallest dimensions).|50 * 500 |25,000|
 |2:|One column of BC | (smallest & largest )|10 * 5000 |50,000|
 |3:|One chunk o AB| (middle & largest)|	100 * 1000 |100,000|
-| | | | |TOTAL:	175,000|
+|  |  |  |  |TOTAL:	175,000|
 
 
 ### Exercise 5.6
