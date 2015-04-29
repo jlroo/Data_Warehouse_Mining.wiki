@@ -725,7 +725,7 @@ when computing a sparse iceberg cube of high dimensionality with over 100 dimens
 
 **LATTICE HERE**
 
-![img5.4](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/lattice.jpg)
+![img5.4](https://raw.githubusercontent.com/jlroo/Data_Warehouse_Mining/master/HW/lattice.png)
 
 **(b) If each cube cell stores one measure with 1 byte,  what is the size of each portion in A, B and C?**
 
