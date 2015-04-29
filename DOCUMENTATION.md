@@ -902,13 +902,13 @@ Use the data below:
 |cosine = SQRT[P(A B) * P(B A)]	|
 
 | |hot dogs|~hot dogs| |
----|---
+---|---|---|---|
 |hamburgers|2000|500|2500|	
 |~hamburgers|1000|1500|2500|
-| |3000|2000|5000|
+|  |3000|2000|5000|
 
 |Probabilities|
----|---
+---|---|
 |P(Hamburgers)|0.4|
 |P(Hot Dogs)|1.2|
 |P(Hamburgers U Hot Dogs)|0.4|
